@@ -1,0 +1,4264 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="Gaziosmanpaşa elektrikçi hizmeti ve elektrik malzemeleri. LED ürünleri, kablo, priz, anahtar, aydınlatma, avize montajı ve WhatsApp sipariş desteği.">
+<meta name="keywords" content="Gaziosmanpaşa elektrikçi, elektrikçi Gaziosmanpaşa, elektrik ustası, elektrik hizmeti, İstanbul elektrikçi">
+  <title>EFE ELEKTRİK | PROFESYONEL ELEKTRİKÇİ & ELEKTRİK MALZEMELERİ</title>
+
+  <link rel="icon" type="image/png" href="electric_bolt_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png">
+
+<meta name="google-adsense-account" content="ca-pub-3470316642962397">
+  <style>
+    :root {
+      --navy: #121210;
+      --navy-light: #10406e;
+   --ink: #142033;
+      --muted: #256cd1;
+      --orange: #f19b5d;
+      --gold: #b3cf5e;
+      --gold-light: #fff3cf;
+      --green: #25d366;
+      --white: #ffffff;
+      --soft: #f5f7fb;
+      --line: #2a2b2d;
+      --danger: #d93434;
+      --shadow: 0 24px 60px rgba(7, 17, 31, .14);
+      --shadow-small: 0 12px 28px rgba(7, 17, 31, .10); 
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      overflow-x: hidden;
+      color: var(--ink);
+      background: var(--soft);
+      font-family: Inter, "Segoe UI", Arial, sans-serif;
+    }
+
+    body.no-scroll {
+      overflow: hidden;
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+      font: inherit;
+    }
+
+    button {
+      cursor: pointer;
+    }
+
+    button:focus-visible,
+    a:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    textarea:focus-visible {
+      outline: 3px solid rgba(255, 179, 0, .62);
+      outline-offset: 3px;
+    }
+
+    .wrap {
+      width: min(1180px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .announcement {
+      padding: 10px 20px;
+      color: #1b1605;
+      background: var(--gold);
+      text-align: center;
+      font-size: 13px;
+      font-weight: 850;
+    }
+
+    .announcement a {
+      margin-left: 7px;
+      color: inherit;
+    }
+
+    .site-header {
+      position: absolute;
+      z-index: 10;
+      top: 36px;
+      left: 0;
+      width: 100%;  
+    }
+
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      color: #fff;
+      text-decoration: none;
+      font-size: 20px;
+      font-weight: 950;
+      letter-spacing: -.6px;
+    }
+
+    .brand-mark {
+      display: grid;
+      width: 45px;
+      height: 45px;
+      place-items: center;
+      border-radius: 14px;
+      color: #1d1600;
+      background: linear-gradient(135deg, #ffd15c, var(--orange));
+      box-shadow: 0 10px 25px rgba(255, 158, 0, .31);
+      font-size: 24px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .nav-links a {
+      color: #e5edf6;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 750;
+      transition: color .2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    .nav-call {
+      padding: 11px 15px;
+      border: 1px solid rgb(0, 0, 0);
+      border-radius: 999px;
+      color: #181919;
+      background: rgba(235, 225, 225, 0.9);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 850;
+      transition: .2s;
+    }
+
+    .nav-call:hover {
+      background: rgba(255, 255, 255, .22);
+      transform: translateY(-2px);
+    }
+
+    .menu-button {
+      display: none;
+      padding: 10px;
+      border: 1px solid rgba(0, 0, 0, 0.25);
+      border-radius: 12px;
+      color: #2e0404;
+      background: transparent;
+      font-size: 21px;
+    }
+
+    .mobile-menu {
+      display: none;
+    }
+
+    .hero {
+      position: relative;
+      min-height: 780px;
+      isolation: isolate;
+      overflow: hidden;
+      color: #fff;
+      background:
+        radial-gradient(circle at 11% 13%, rgba(255, 179, 0, .32), transparent 25%),
+        radial-gradient(circle at 85% 70%, rgba(13, 103, 197, .34), transparent 29%),
+        linear-gradient(135deg, #020812 0%, #07111f 50%, #102a43 100%);
+    }
+
+    .hero::before {
+      position: absolute;
+      z-index: -1;
+      top: 55px;
+      right: -75px;
+      content: "⚡";
+      color: rgba(255, 179, 0, .075);
+      font-size: clamp(290px, 34vw, 550px);
+      line-height: 1;
+      transform: rotate(9deg);
+      animation: boltPulse 4s ease-in-out infinite;
+    }
+
+    .hero::after {
+      position: absolute;
+      z-index: -1;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      height: 170px;
+      content: "";
+      background: linear-gradient(transparent, rgba(2, 8, 18, .45));
+    }
+
+    @keyframes boltPulse {
+      50% {
+        opacity: .72;
+        transform: rotate(2deg) scale(1.08);
+      }
+    }
+
+    .hero-grid {
+      display: grid;
+      min-height: 780px;
+      padding: 184px 0 112px;
+      grid-template-columns: 1.1fr .9fr;
+      align-items: center;
+      gap: 52px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 13px;
+      border: 1px solid rgba(255, 209, 92, .28);
+      border-radius: 999px;
+      color: #ffe7a5;
+      background: rgba(255, 179, 0, .12);
+      font-size: 13px;
+      font-weight: 850;
+    }
+
+    h1 {
+      max-width: 720px;
+      margin: 21px 0 19px;
+      font-size: clamp(45px, 6.3vw, 78px);
+      line-height: .98;
+      letter-spacing: -3.6px;
+    }
+
+    h1 em {
+      color: var(--gold);
+      font-style: normal;
+    }
+
+    .hero-copy {
+      max-width: 620px;
+      color: #cad6e3;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 30px;
+    }
+
+    .button {
+      display: inline-flex;
+      min-height: 52px;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 0 20px;
+      border: 0;
+      border-radius: 14px;
+      text-decoration: none;
+      font-weight: 900;
+      transition: transform .2s, box-shadow .2s, background .2s;
+    }
+
+    .button:hover {
+      transform: translateY(-3px);
+    }
+
+    .button-primary {
+      color: #1c1600;
+      background: linear-gradient(135deg, #ffd66b, #ff9e00);
+      box-shadow: 0 15px 32px rgba(255, 166, 0, .26);
+    }
+
+    .button-glass {
+      border: 1px solid rgba(255, 255, 255, .18); 
+      color: #5adb70;
+      background: rgba(255, 255, 255, .09);
+    }
+
+    .button-green {
+      color: #e8d9d9;
+      background: var(--green);
+      box-shadow: 0 12px 25px rgba(37, 211, 102, .22);
+    }
+
+    .hero-points {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 17px;
+      margin-top: 39px;
+      color: #0073ff;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .contact-card {   
+      padding: 28px;
+      border: 1px solid rgba(255, 255, 255, .16);
+      border-radius: 28px;
+      background: linear-gradient(145deg, rgba(255, 255, 255, .15), rgba(255, 255, 255, .04));
+      box-shadow: 0 35px 80px rgba(0, 0, 0, .24);
+      backdrop-filter: blur(15px);
+    }
+
+    .contact-card-kicker {
+      color: #ffe5a1;
+      font-size: 13px;
+      font-weight: 850;
+    }
+
+    .contact-card h2 {
+      margin: 8px 0;
+      color: #fff;
+      font-size: 29px;
+      letter-spacing: -1px;
+    }
+
+    .contact-card > p {
+      margin: 0 0 21px;
+      color: #cad6e3;
+      font-size: 14px;
+      line-height: 1.55;
+    }
+
+    .quick-contact {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      padding: 15px 0;
+      border-top: 1px solid rgba(255, 255, 255, .12);
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .quick-icon {
+      display: grid;
+      width: 43px;
+      height: 43px;
+      flex: 0 0 auto;
+      place-items: center;
+      border-radius: 13px;
+      background: rgba(255, 179, 0, .15);
+      font-size: 19px;
+    }
+
+    .quick-contact strong {
+      display: block;
+      font-size: 14px;
+    }
+
+    .quick-contact small {
+      color: #c9d5e1;
+      font-size: 12px;
+    }
+
+    .stats {
+      position: relative;
+      z-index: 3;
+      margin-top: -48px;
+    }
+
+    .stats-grid {
+      display: grid;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 23px;
+      background: #fff;
+      box-shadow: var(--shadow);
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .stat {
+      padding: 25px 28px;
+      border-right: 1px solid var(--line);
+    }
+
+    .stat:last-child {
+      border-right: 0;
+    }
+
+    .stat strong {
+      display: block;
+      color: var(--navy);
+      font-size: 27px;
+      letter-spacing: -1px;
+    }
+
+    .stat span {
+      display: block;
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    main {
+      padding: 84px 0 0;
+    }
+
+    section {
+      scroll-margin-top: 40px;
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 25px;
+      margin-bottom: 28px;
+    }
+
+    .section-kicker {
+      color: var(--orange);
+      font-size: 12px;
+      font-weight: 950;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+    }
+
+    .section-heading h2 {
+      margin: 8px 0 0;
+      color: var(--navy);
+      font-size: clamp(30px, 4vw, 43px);
+      letter-spacing: -1.7px;
+    }
+
+    .section-description {
+      max-width: 430px;
+      margin: 0;
+      color: var(--muted);
+      text-align: right;
+      line-height: 1.6;
+    }
+
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .benefit-card {
+      padding: 24px;
+      border: 1px solid var(--line);
+      border-radius: 21px;
+      background: #fff;
+      transition: .2s;
+    }
+
+    .benefit-card:hover {
+      box-shadow: var(--shadow-small);
+      transform: translateY(-5px);
+    }
+
+    .benefit-icon {
+      display: grid;
+      width: 49px;
+      height: 49px;
+      place-items: center;
+      border-radius: 15px;
+      background: var(--gold-light);
+      font-size: 23px;
+    }
+
+    .benefit-card h3 {
+      margin: 16px 0 8px;
+      font-size: 18px;
+    }
+
+    .benefit-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .catalog-section {
+      padding: 90px 0;
+    }
+
+    .catalog-panel {
+      padding: 22px;
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      background: linear-gradient(145deg, #fff, #f7faff);
+      box-shadow: var(--shadow);
+    }
+
+    .catalog-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 13px;
+      margin-bottom: 18px;
+    }
+
+    .search-wrap {
+      position: relative;
+      flex: 1;
+    }
+
+    .search-wrap span {
+      position: absolute;
+      top: 50%;
+      left: 16px;
+      transform: translateY(-50%);
+    }
+
+    #search {
+      width: 100%;
+      height: 53px;
+      padding: 0 16px 0 45px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      outline: 0;
+      color: var(--ink);
+      background: #fafbfd;
+      transition: .2s;
+    }
+
+    #search:focus {
+      border-color: var(--gold);
+      background: #fff;
+      box-shadow: 0 0 0 4px rgba(255, 179, 0, .15);
+    }
+
+    .result-count {
+      min-width: 140px;
+      color: var(--muted);
+      text-align: right;
+      white-space: nowrap;
+      font-size: 13px;
+      font-weight: 750;
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 26px;
+    }
+
+    .filter {
+      padding: 10px 14px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: #526176;
+      background: #fff;
+      font-size: 13px;
+      font-weight: 850;
+      transition: .2s;
+    }
+
+    .filter:hover,
+    .filter[aria-pressed="true"] {
+      border-color: var(--navy);
+      color: #fff;
+      background: var(--navy);
+    }
+
+    .catalog-category {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 28px 0 14px;
+      color: var(--navy);
+      font-size: 20px;
+    }
+
+    .catalog-category:first-child {
+      margin-top: 0;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+    }
+
+    .product-card {
+      display: flex;
+      min-height: 219px;
+      flex-direction: column;
+      padding: 19px;
+      overflow: hidden;
+      border: 1px solid #e5eaf1;
+      border-radius: 19px;
+      background: linear-gradient(155deg, #fff 0%, #f8fbff 100%);
+      transition: transform .2s, box-shadow .2s, border-color .2s;
+    }
+
+    .product-card:hover {
+      border-color: #ffdc81;
+      box-shadow: var(--shadow-small);
+      transform: translateY(-5px);
+    }
+
+    .product-topline {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .product-category {
+      color: var(--orange);
+      font-size: 11px;
+      font-weight: 900;
+      letter-spacing: .75px;
+      text-transform: uppercase;
+    }
+
+    .stock-badge {
+      padding: 4px 8px;
+      border-radius: 999px;
+      color: #087f3d;
+      background: #e7f8ee;
+      font-size: 10px;
+      font-weight: 900;
+    }
+
+    .stock-badge.out-of-stock {
+      color: #d93434;
+      background: #fee2e2;
+    }
+
+    .stock-badge.service {
+      color: #1260a6;
+      background: #e6f2ff;
+    }
+
+    .product-card h3 {
+      margin: 11px 0 7px;
+      color: var(--ink);
+      font-size: 17px;
+      line-height: 1.35;
+    }
+
+    .product-detail {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.45;
+    }
+
+    .product-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: auto;
+      padding-top: 18px;
+      border-top: 1px solid #edf1f5;
+    }
+
+    .price-note {
+      display: block;
+      margin-bottom: 2px;
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    .price {
+      display: inline-block;
+      padding: 5px 9px;
+      border-radius: 9px;
+      color: #9a4700;
+      background: #fff1d0;
+      font-size: 19px;
+      font-weight: 950;
+      letter-spacing: -.4px;
+    }
+
+    .add-to-cart {
+      min-width: 42px;
+      height: 40px;
+      padding: 0 11px;
+      border: 0;
+      border-radius: 12px;
+      color: #221800;
+      background: var(--gold);
+      font-size: 13px;
+      font-weight: 900;
+      transition: .2s;
+    }
+
+    .add-to-cart:hover {
+      color: #fff;
+      background: var(--orange);
+    }
+
+    .add-to-cart[disabled] {
+      cursor: not-allowed;
+      color: #8290a0;
+      background: #e6ebf0;
+    }
+
+    .empty-results {
+      padding: 50px 20px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    .service-band {
+      padding: 76px 0;
+      color: #fff;
+      background:
+        radial-gradient(circle at 15% 30%, rgba(255, 179, 0, .22), transparent 23%),
+        linear-gradient(130deg, #07111f, #102a43);
+    }
+
+    .service-band .section-heading h2 {
+      color: #fff;
+    }
+
+    .service-band .section-description {
+      color: #c4d1df;
+    }
+
+    .service-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+
+    .service-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 19px;
+      border: 1px solid rgba(255, 255, 255, .13);
+      border-radius: 18px;
+      background: rgba(255, 255, 255, .06);
+    }
+
+    .service-item-icon {
+      display: grid;
+      width: 48px;
+      height: 48px;
+      flex: 0 0 auto;
+      place-items: center;
+      border-radius: 14px;
+      background: rgba(255, 179, 0, .16);
+      font-size: 22px;
+    }
+
+    .service-item h3 {
+      margin: 0 0 5px;
+      font-size: 16px;
+    }
+
+    .service-item p {
+      margin: 0;
+      color: #c6d3df;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    .quote-section {
+      padding: 88px 0;
+    }
+
+    .quote-layout {
+      display: grid;
+      overflow: hidden;
+      border-radius: 28px;
+      background: #fff;
+      box-shadow: var(--shadow);
+      grid-template-columns: .85fr 1.15fr;
+    }
+
+    .quote-copy {
+      padding: 42px;
+      color: #fff;
+      background:
+        radial-gradient(circle at 10% 5%, rgba(255, 179, 0, .27), transparent 28%),
+        linear-gradient(140deg, #07111f, #173c5b);
+    }
+
+    .quote-copy h2 {
+      margin: 8px 0 13px;
+      color: #fff;
+      font-size: 36px;
+      letter-spacing: -1.4px;
+    }
+
+    .quote-copy p {
+      color: #c8d5e1;
+      line-height: 1.65;
+    }
+
+    .quote-contacts {
+      margin-top: 28px;
+    }
+
+    .quote-contacts a {
+      display: block;
+      padding: 13px 0;
+      border-top: 1px solid rgba(255, 255, 255, .13);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 750;
+    }
+
+    .quote-form {
+      padding: 38px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .field.full {
+      grid-column: 1 / -1;
+    }
+
+    .field label {
+      color: #334155;
+      font-size: 13px;
+      font-weight: 850;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 13px 14px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      outline: none;
+      color: var(--ink);
+      background: #fafbfd;
+      transition: .2s;
+    }
+
+    .field textarea {
+      min-height: 109px;
+      resize: vertical;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      border-color: var(--gold);
+      background: #fff;
+      box-shadow: 0 0 0 4px rgba(255, 179, 0, .13);
+    }
+
+    .form-button {
+      width: 100%;
+      margin-top: 20px;
+    }
+
+    .reviews-section {
+      padding: 0 0 88px;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .review {
+      padding: 23px;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      background: #fff;
+    }
+
+    .stars {
+      color: var(--gold);
+      letter-spacing: 2px;
+    }
+
+    .review p {
+      color: #4b5b70;
+      font-size: 14px;
+      line-height: 1.65;
+    }
+
+    .review-person {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      margin-top: 17px;
+    }
+
+    .avatar {
+      display: grid;
+      width: 39px;
+      height: 39px;
+      place-items: center;
+      border-radius: 50%;
+      color: #fff;
+      background: var(--navy);
+      font-size: 13px;
+      font-weight: 900;
+    }
+
+    .review-person strong {
+      display: block;
+      font-size: 14px;
+    }
+
+    .review-person small {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .faq-section {
+      padding-bottom: 88px;
+    }
+
+    .faq-list {
+      border-top: 1px solid var(--line);
+    }
+
+    .faq {
+      border-bottom: 1px solid var(--line);
+    }
+
+    .faq summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 4px;
+      list-style: none;
+      color: var(--navy);
+      font-weight: 850;
+      cursor: pointer;
+    }
+
+    .faq summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq summary::after {
+      content: "+";
+      color: var(--orange);
+      font-size: 25px;
+      font-weight: 400;
+    }
+
+    .faq[open] summary::after {
+      content: "−";
+    }
+
+    .faq p {
+      max-width: 820px;
+      margin: -4px 0 20px;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    .manager-section {
+      padding: 0 0 88px;
+    }
+
+    .manager-card {
+      position: relative;
+      display: grid;
+      overflow: hidden;
+      padding: 38px;
+      border-radius: 28px;
+      color: #fff;
+      background:
+        radial-gradient(circle at 88% 15%, rgba(255, 179, 0, .24), transparent 23%),
+        linear-gradient(135deg, #07111f, #133858);
+      box-shadow: var(--shadow);
+      grid-template-columns: auto 1fr auto;
+      align-items: center;
+      gap: 26px;
+    }
+
+    .manager-card::after {
+      position: absolute;
+      right: -11px;
+      bottom: -38px;
+      content: "EFE";
+      color: rgba(255, 255, 255, .045);
+      font-size: 145px;
+      font-weight: 950;
+      letter-spacing: -10px;
+      pointer-events: none;
+    }
+
+    .manager-monogram {
+      display: grid;
+      width: 78px;
+      height: 78px;
+      place-items: center;
+      border-radius: 22px;
+      color: #211700;
+      background: linear-gradient(135deg, #ffe083, #ff9d00);
+      box-shadow: 0 15px 32px rgba(0, 0, 0, .2);
+      font-size: 26px;
+      font-weight: 950;
+    }
+
+    .manager-card h2 {
+      margin: 6px 0 7px;
+      color: #fff;
+      font-size: 29px;
+      letter-spacing: -1px;
+    }
+
+    .manager-card p {
+      max-width: 580px;
+      margin: 0;
+      color: #c9d6e2;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .manager-label {
+      color: #ffe49a;
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: 1.1px;
+    }
+
+    footer {
+      padding: 45px 0 25px;
+      color: #d9e3ed;
+      background: var(--navy);
+    }
+
+    .footer-main {
+      display: flex;
+      justify-content: space-between;
+      gap: 30px;
+      padding-bottom: 35px;
+    }
+
+    .footer-description {
+      max-width: 340px;
+      margin: 14px 0 0;
+      color: #9eb0c3;
+      font-size: 14px;
+      line-height: 1.65;
+    }
+
+    .footer-title {
+      margin: 5px 0 13px;
+      color: #fff;
+      font-size: 14px;
+    }
+
+    .footer-list {
+      display: grid;
+      gap: 9px;
+    }
+
+    .footer-list a {
+      color: #aebed0;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .footer-list a:hover {
+      color: var(--gold);
+    }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, .12);
+      color: #8498ad;
+      font-size: 12px;
+    }
+
+    .cart-fab {
+      position: fixed;
+      z-index: 50;
+      right: 23px;
+      bottom: 23px;
+      padding: 15px 18px;
+      border: 0;
+      border-radius: 16px;
+      color: #fff;
+      background: linear-gradient(135deg, #102a43, #07111f);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, .28);
+      font-size: 15px;
+      font-weight: 900;
+    }
+
+    .cart-count {
+      display: inline-grid;
+      min-width: 22px;
+      height: 22px;
+      margin-left: 5px;
+      place-items: center;
+      border-radius: 50%;
+      color: #1f1700;
+      background: var(--gold);
+      font-size: 12px;
+    }
+
+    .back-top {
+      position: fixed;
+      z-index: 49;
+      right: 25px;
+      bottom: 91px;
+      display: grid;
+      width: 45px;
+      height: 45px;
+      place-items: center;
+      border: 0;
+      border-radius: 14px;
+      opacity: 0;
+      visibility: hidden;
+      color: #fff;
+      background: var(--navy);
+      box-shadow: var(--shadow-small);
+      transition: .2s;
+    }
+
+    .back-top.show {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .overlay {
+      position: fixed;
+      z-index: 60;
+      inset: 0;
+      opacity: 0;
+      visibility: hidden;
+      background: rgba(4, 12, 22, .55);
+      transition: .25s;
+    }
+
+    .overlay.show {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .cart-panel {
+      position: fixed;
+      z-index: 61;
+      top: 0;
+      right: 0;
+      display: flex;
+      width: min(420px, 100%);
+      height: 100%;
+      flex-direction: column;
+      padding: 24px;
+      background: #fff;
+      box-shadow: -20px 0 55px rgba(0, 0, 0, .22);
+      transform: translateX(105%);
+      transition: transform .32s ease;
+    }
+
+    .cart-panel.show {
+      transform: translateX(0);
+    }
+
+    .cart-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 17px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .cart-header h2 {
+      margin: 0;
+      color: var(--navy);
+      font-size: 25px;
+    }
+
+    .close-button {
+      width: 39px;
+      height: 39px;
+      border: 0;
+      border-radius: 12px;
+      color: var(--ink);
+      background: #f1f4f8;
+      font-size: 25px;
+    }
+
+    .cart-items {
+      flex: 1;
+      overflow: auto;
+      padding: 13px 0;
+    }
+
+    .cart-empty {
+      padding: 50px 14px;
+      color: var(--muted);
+      text-align: center;
+      line-height: 1.6;
+    }
+
+    .cart-item {
+      padding: 15px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .cart-item-top {
+      display: flex;
+      align-items: start;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .cart-item-top strong {
+      display: block;
+      font-size: 14px;
+      line-height: 1.4;
+    }
+
+    .cart-item-top small {
+      display: block;
+      margin-top: 3px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .cart-subtotal {
+      color: var(--orange);
+      white-space: nowrap;
+      font-weight: 900;
+    }
+
+    .cart-item-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 12px;
+    }
+
+    .quantity {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px;
+      border-radius: 10px;
+      background: #f2f5f8;
+    }
+
+    .quantity button {
+      width: 28px;
+      height: 28px;
+      border: 0;
+      border-radius: 7px;
+      color: var(--ink);
+      background: #fff;
+      font-weight: 950;
+    }
+
+    .remove {
+      border: 0;
+      color: var(--danger);
+      background: none;
+      font-size: 13px;
+      font-weight: 850;
+    }
+
+    .cart-footer {
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+    }
+
+    .cart-total {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 13px;
+      font-size: 19px;
+      font-weight: 950;
+    }
+
+    .checkout {
+      width: 100%;
+    }
+
+    .checkout[disabled] {
+      cursor: not-allowed;
+      opacity: .55;
+    }
+
+    .toast {
+      position: fixed;
+      z-index: 100;
+      bottom: 24px;
+      left: 50%;
+      max-width: calc(100% - 40px);
+      padding: 13px 18px;
+      border-radius: 12px;
+      opacity: 0;
+      color: #fff;
+      background: var(--navy);
+      box-shadow: var(--shadow);
+      font-size: 14px;
+      font-weight: 750;
+      transform: translate(-50%, 100px);
+      transition: .3s;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .nav-links {
+        display: none;
+      }
+
+      .menu-button {
+        display: block;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-card {
+        max-width: 580px;
+      }
+
+      .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .quote-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .mobile-menu.open {
+        position: absolute;
+        top: 59px;
+        right: 0;
+        left: 0;
+        display: grid;
+        gap: 8px;
+        padding: 14px;
+        border: 1px solid rgba(255, 255, 255, .16);
+        border-radius: 17px;
+        background: #102a43;
+        box-shadow: var(--shadow);
+      }
+
+      .mobile-menu a {
+        padding: 10px;
+        border-radius: 9px;
+        color: #fff;
+        text-decoration: none;
+        font-weight: 750;
+      }
+    }
+
+    @media (max-width: 650px) {
+      .wrap {
+        width: min(100% - 28px, 1180px);
+      }
+
+      .site-header {
+        top: 34px;
+      }
+
+      .nav-call {
+        display: none;
+      }
+
+      .hero {
+        min-height: auto;
+      }
+
+      .hero-grid {
+        min-height: auto;
+        padding: 140px 0 75px;
+        gap: 38px;
+      }
+
+      h1 {
+        font-size: clamp(41px, 12vw, 60px);
+        letter-spacing: -2.4px;
+      }
+
+      .stats {
+        margin-top: 0;
+      }
+
+      .stats-grid {
+        border-radius: 0;
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .stat {
+        border-bottom: 1px solid var(--line);
+      }
+
+      .stat:nth-child(2) {
+        border-right: 0;
+      }
+
+      .stat:nth-child(3),
+      .stat:nth-child(4) {
+        border-bottom: 0;
+      }
+
+      .section-heading {
+        align-items: start;
+        flex-direction: column;
+      }
+
+      .section-description {
+        text-align: left;
+      }
+
+      .benefits-grid,
+      .reviews-grid,
+      .service-list,
+      .product-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .catalog-panel {
+        padding: 14px;
+      }
+
+      .catalog-top {
+        align-items: stretch;
+        flex-direction: column;
+      }
+
+      .result-count {
+        text-align: left;
+      }
+
+      .quote-copy,
+      .quote-form {
+        padding: 28px 21px;
+      }
+
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .field.full {
+        grid-column: auto;
+      }
+
+      .footer-main,
+      .footer-bottom {
+        align-items: start;
+        flex-direction: column;
+      }
+
+      .manager-card {
+        grid-template-columns: 1fr;
+        align-items: start;
+        padding: 27px 22px;
+      }
+
+      .cart-fab {
+        right: 14px;
+        bottom: 14px;
+      }
+
+      .back-top {
+        right: 15px;
+        bottom: 82px;
+      }
+    }
+  </style>
+
+<style id="atelier-premium-style">
+/* ============================================================================
+   EFE ELEKTRİK — ATELIER EDITION
+   A premium visual layer: obsidian, porcelain, electric cobalt and champagne.
+   ============================================================================ */
+
+:root {
+  --atelier-ink: #0a0b0f;
+  --atelier-deep: #11131a;
+  --atelier-carbon: #1c1e27;
+  --atelier-paper: #f6f4ef;
+  --atelier-mist: #eeece5;
+  --atelier-champagne: #d3ad67;
+  --atelier-champagne-bright: #f8d690;
+  --atelier-cobalt: #315fdb;
+  --atelier-cobalt-soft: #dce7ff;
+  --atelier-emerald: #0b9c73;
+  --atelier-line: rgba(18, 20, 28, .12);
+  --atelier-line-light: rgba(255, 255, 255, .14);
+  --atelier-shadow-1: 0 2px 4px rgba(14, 16, 23, .04), 0 10px 28px rgba(14, 16, 23, .06);
+  --atelier-shadow-2: 0 18px 54px rgba(8, 10, 17, .12), 0 3px 10px rgba(8, 10, 17, .06);
+  --atelier-shadow-3: 0 36px 100px rgba(5, 8, 18, .28);
+  --atelier-radius-xs: 12px;
+  --atelier-radius-sm: 18px;
+  --atelier-radius-md: 28px;
+  --atelier-radius-lg: 42px;
+  --atelier-ease: cubic-bezier(.22, 1, .36, 1);
+}
+
+html {
+  background: var(--atelier-paper);
+}
+
+body {
+  position: relative;
+  color: #1a1d27;
+  background:
+    radial-gradient(circle at 10% 15%, rgba(211, 173, 103, .12), transparent 25rem),
+    radial-gradient(circle at 88% 44%, rgba(49, 95, 219, .08), transparent 34rem),
+    var(--atelier-paper);
+  font-family: Inter, Avenir, "Segoe UI", Arial, sans-serif;
+  letter-spacing: -.01em;
+}
+
+body::selection {
+  color: #101117;
+  background: var(--atelier-champagne-bright);
+}
+
+body::before {
+  position: fixed;
+  z-index: 20;
+  inset: 0;
+  pointer-events: none;
+  content: "";
+  opacity: .16;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.78' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.4'/%3E%3C/svg%3E");
+  mix-blend-mode: soft-light;
+}
+
+body.no-scroll {
+  overflow: hidden;
+}
+
+::selection {
+  color: #111319;
+  background: #e8c276;
+}
+
+.atelier-ambient {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.atelier-ambient__orb {
+  position: absolute;
+  width: 34rem;
+  height: 34rem;
+  border-radius: 50%;
+  opacity: .22;
+  filter: blur(60px);
+  will-change: transform;
+}
+
+.atelier-ambient__orb--gold {
+  top: 15rem;
+  left: -17rem;
+  background: #e8ae42;
+  animation: atelierOrbitOne 20s var(--atelier-ease) infinite alternate;
+}
+
+.atelier-ambient__orb--blue {
+  top: 42rem;
+  right: -20rem;
+  background: #6388f4;
+  animation: atelierOrbitTwo 24s var(--atelier-ease) infinite alternate;
+}
+
+.atelier-progress {
+  position: fixed;
+  z-index: 100;
+  top: 0;
+  left: 0;
+  width: var(--atelier-progress, 0%);
+  height: 3px;
+  pointer-events: none;
+  background: linear-gradient(90deg, var(--atelier-champagne), #f7dc9a 35%, var(--atelier-cobalt));
+  box-shadow: 0 0 18px rgba(211, 173, 103, .75);
+  transition: width .08s linear;
+}
+
+.atelier-cursor-glow {
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  width: 33rem;
+  height: 33rem;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(circle, rgba(211, 173, 103, .12) 0%, rgba(211, 173, 103, .045) 27%, transparent 68%);
+  transform: translate3d(-50%, -50%, 0);
+  transition: opacity .4s ease;
+}
+
+body.atelier-pointer .atelier-cursor-glow {
+  opacity: 1;
+}
+
+.announcement {
+  position: relative;
+  z-index: 12;
+  min-height: 36px;
+  padding: 9px 20px;
+  overflow: hidden;
+  color: rgba(255, 255, 255, .92);
+  background: #0d1018;
+  box-shadow: inset 0 -1px 0 rgba(255, 255, 255, .12);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.announcement::after {
+  position: absolute;
+  top: 0;
+  left: -70%;
+  width: 40%;
+  height: 100%;
+  content: "";
+  opacity: .25;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .8), transparent);
+  transform: skewX(-22deg);
+  animation: atelierShine 8s ease-in-out infinite;
+}
+
+.announcement a {
+  position: relative;
+  z-index: 1;
+  margin-left: 9px;
+  color: var(--atelier-champagne-bright);
+  text-underline-offset: 4px;
+}
+
+.site-header {
+  position: absolute;
+  z-index: 30;
+  top: 36px;
+  padding-top: 19px;
+  transition: transform .5s var(--atelier-ease), background .4s ease, box-shadow .4s ease;
+}
+
+.site-header.atelier-header-scrolled {
+  position: fixed;
+  top: 0;
+  padding: 11px 0;
+  background: rgba(10, 11, 15, .88);
+  box-shadow: 0 15px 42px rgba(0, 0, 0, .2);
+  backdrop-filter: blur(18px) saturate(1.3);
+}
+
+.navbar {
+  min-height: 65px;
+  padding: 9px 10px 9px 15px;
+  border: 1px solid rgba(255, 255, 255, .13);
+  border-radius: 20px;
+  background: rgba(14, 16, 24, .45);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, .08);
+  backdrop-filter: blur(16px) saturate(1.25);
+  transition: border-color .35s ease, background .35s ease, border-radius .4s var(--atelier-ease);
+}
+
+.atelier-header-scrolled .navbar {
+  border-color: transparent;
+  border-radius: 15px;
+  background: transparent;
+  box-shadow: none;
+}
+
+.brand {
+  gap: 11px;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 850;
+  letter-spacing: -.045em;
+}
+
+.brand-mark {
+  position: relative;
+  width: 42px;
+  height: 42px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, .2);
+  border-radius: 14px;
+  color: #201807;
+  background: linear-gradient(135deg, #fff3c8 0%, #d5a950 48%, #a87421 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .75), 0 9px 22px rgba(0, 0, 0, .22);
+  font-size: 21px;
+  transition: transform .45s var(--atelier-ease), box-shadow .45s var(--atelier-ease);
+}
+
+.brand:hover .brand-mark {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .85), 0 12px 25px rgba(211, 173, 103, .36);
+  transform: rotate(-8deg) scale(1.07);
+}
+
+.nav-links {
+  gap: 5px;
+}
+
+.nav-links a {
+  position: relative;
+  padding: 10px 12px;
+  border-radius: 10px;
+  color: rgba(255, 255, 255, .72);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .01em;
+  transition: color .25s ease, background .25s ease;
+}
+
+.nav-links a::after {
+  position: absolute;
+  right: 12px;
+  bottom: 6px;
+  left: 12px;
+  height: 1px;
+  content: "";
+  background: var(--atelier-champagne-bright);
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform .35s var(--atelier-ease);
+}
+
+.nav-links a:hover,
+.nav-links a.atelier-link-active {
+  color: #fff;
+  background: rgba(255, 255, 255, .06);
+}
+
+.nav-links a:hover::after,
+.nav-links a.atelier-link-active::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+.nav-call {
+  min-height: 42px;
+  padding: 0 15px;
+  border: 1px solid rgba(255, 255, 255, .25);
+  color: #1b1710;
+  background: linear-gradient(135deg, #f8e3b1, #d8ab5e);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .7);
+  font-size: 12px;
+  font-weight: 850;
+  letter-spacing: .01em;
+}
+
+.nav-call:hover {
+  border-color: rgba(255, 255, 255, .6);
+  color: #17120a;
+  background: linear-gradient(135deg, #fff0c8, #e7bc70);
+  box-shadow: 0 9px 26px rgba(211, 173, 103, .2);
+  transform: translateY(-2px);
+}
+
+.hero {
+  min-height: 820px;
+  overflow: clip;
+  background:
+    linear-gradient(118deg, rgba(4, 6, 12, .96), rgba(10, 13, 24, .82) 50%, rgba(21, 35, 79, .8)),
+    radial-gradient(circle at 18% 4%, rgba(211, 173, 103, .23), transparent 22%),
+    #090b11;
+}
+
+.hero::before {
+  z-index: -1;
+  top: 70px;
+  right: -82px;
+  color: rgba(248, 214, 144, .065);
+  text-shadow: 0 0 130px rgba(211, 173, 103, .2);
+  animation: atelierBolt 8s var(--atelier-ease) infinite alternate;
+}
+
+.hero::after {
+  z-index: -1;
+  height: 46%;
+  opacity: .9;
+  background: linear-gradient(transparent, #11131b 96%);
+}
+
+.hero-grid {
+  position: relative;
+  min-height: 820px;
+  padding: 196px 0 126px;
+  gap: 70px;
+}
+
+.hero-grid::before {
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  right: -15vw;
+  width: min(58vw, 780px);
+  height: 100%;
+  content: "";
+  opacity: .55;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, .055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, .055) 1px, transparent 1px);
+  background-size: 52px 52px;
+  mask-image: radial-gradient(circle at 54% 43%, #000 0%, transparent 66%);
+  transform: perspective(900px) rotateY(-16deg) translate3d(var(--hero-grid-x, 0px), var(--hero-grid-y, 0px), 0);
+  transition: transform .35s ease-out;
+}
+
+.hero-grid > div:first-child,
+.contact-card {
+  position: relative;
+  z-index: 1;
+}
+
+.eyebrow {
+  padding: 8px 12px;
+  border-color: rgba(248, 214, 144, .32);
+  color: #f7dda7;
+  background: rgba(211, 173, 103, .09);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .08);
+  font-size: 11px;
+  letter-spacing: .035em;
+}
+
+h1 {
+  max-width: 730px;
+  margin-top: 24px;
+  margin-bottom: 22px;
+  color: #fffdf8;
+  font-size: clamp(47px, 6.1vw, 78px);
+  font-weight: 850;
+  letter-spacing: -.075em;
+  text-wrap: balance;
+}
+
+h1 em {
+  position: relative;
+  color: var(--atelier-champagne-bright);
+  text-shadow: 0 0 42px rgba(211, 173, 103, .22);
+}
+
+.hero-copy {
+  max-width: 600px;
+  color: rgba(231, 235, 247, .74);
+  font-size: 16px;
+  line-height: 1.78;
+}
+
+.hero-actions {
+  gap: 11px;
+  margin-top: 34px;
+}
+
+.button {
+  position: relative;
+  min-height: 52px;
+  overflow: hidden;
+  isolation: isolate;
+  padding: 0 19px;
+  border-radius: 14px;
+  font-size: 13px;
+  font-weight: 850;
+  letter-spacing: -.01em;
+  transition: transform .45s var(--atelier-ease), box-shadow .45s var(--atelier-ease), color .3s ease, background .3s ease;
+}
+
+.button::before {
+  position: absolute;
+  z-index: -1;
+  top: -100%;
+  left: -30%;
+  width: 65%;
+  height: 340%;
+  content: "";
+  opacity: 0;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .5), transparent);
+  transform: rotate(26deg);
+  transition: transform .8s var(--atelier-ease), opacity .3s ease;
+}
+
+.button:hover::before {
+  opacity: .8;
+  transform: translateX(260%) rotate(26deg);
+}
+
+.button:hover {
+  transform: translateY(-4px);
+}
+
+.button-primary {
+  border: 1px solid rgba(255, 255, 255, .3);
+  color: #201709;
+  background: linear-gradient(135deg, #fff0c9 0%, #e8c075 42%, #b87e28 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .82), 0 14px 30px rgba(177, 120, 33, .25);
+}
+
+.button-primary:hover {
+  color: #171008;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .95), 0 22px 42px rgba(177, 120, 33, .35);
+}
+
+.button-glass {
+  border-color: rgba(255, 255, 255, .16);
+  color: #f2f4fa;
+  background: rgba(255, 255, 255, .07);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .07);
+  backdrop-filter: blur(10px);
+}
+
+.button-glass:hover {
+  border-color: rgba(248, 214, 144, .5);
+  color: #fff;
+  background: rgba(255, 255, 255, .13);
+}
+
+.button-green {
+  border: 1px solid rgba(255, 255, 255, .2);
+  color: #f7fffb;
+  background: linear-gradient(135deg, #0cb785, #07845f);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .25), 0 15px 30px rgba(5, 130, 93, .22);
+}
+
+.button-green:hover {
+  background: linear-gradient(135deg, #14c993, #07936a);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .3), 0 19px 38px rgba(5, 130, 93, .34);
+}
+
+.hero-points {
+  gap: 11px 20px;
+  margin-top: 35px;
+  color: rgba(249, 234, 197, .82);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.hero-points span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.hero-points span::first-letter {
+  color: var(--atelier-champagne-bright);
+}
+
+.contact-card {
+  padding: 32px;
+  overflow: hidden;
+  border-color: rgba(255, 255, 255, .17);
+  border-radius: 27px;
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, .16), rgba(255, 255, 255, .035)),
+    rgba(13, 16, 28, .52);
+  box-shadow: var(--atelier-shadow-3), inset 0 1px 0 rgba(255, 255, 255, .15);
+  backdrop-filter: blur(21px) saturate(1.18);
+  transform: perspective(900px) rotateX(var(--contact-rotate-x, 0deg)) rotateY(var(--contact-rotate-y, 0deg));
+  transition: transform .5s var(--atelier-ease), border-color .35s ease, box-shadow .45s ease;
+}
+
+.contact-card::before {
+  position: absolute;
+  top: -50%;
+  right: -35%;
+  width: 90%;
+  aspect-ratio: 1;
+  border: 1px solid rgba(248, 214, 144, .16);
+  border-radius: 50%;
+  content: "";
+  box-shadow: 0 0 0 34px rgba(248, 214, 144, .035), 0 0 0 68px rgba(248, 214, 144, .022);
+}
+
+.contact-card:hover {
+  border-color: rgba(248, 214, 144, .34);
+  box-shadow: 0 44px 110px rgba(1, 3, 9, .34), inset 0 1px 0 rgba(255, 255, 255, .18);
+}
+
+.contact-card-kicker {
+  position: relative;
+  color: var(--atelier-champagne-bright);
+  font-size: 11px;
+  font-weight: 850;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.contact-card h2 {
+  position: relative;
+  margin: 9px 0 13px;
+  color: #fff;
+  font-size: 25px;
+  letter-spacing: -.045em;
+}
+
+.contact-card > p {
+  position: relative;
+  max-height: 265px;
+  padding-right: 8px;
+  overflow: auto;
+  color: rgba(226, 233, 245, .75);
+  font-size: 13px;
+  line-height: 1.66;
+  scrollbar-color: rgba(248, 214, 144, .55) transparent;
+  scrollbar-width: thin;
+}
+
+.quick-contact {
+  position: relative;
+  margin-right: -6px;
+  margin-left: -6px;
+  padding: 14px 6px;
+  border-top-color: rgba(255, 255, 255, .1);
+  border-radius: 13px;
+  transition: background .3s ease, transform .35s var(--atelier-ease), padding .35s var(--atelier-ease);
+}
+
+.quick-contact:hover {
+  padding-right: 10px;
+  padding-left: 10px;
+  background: rgba(255, 255, 255, .065);
+  transform: translateX(3px);
+}
+
+.quick-icon {
+  width: 41px;
+  height: 41px;
+  border: 1px solid rgba(248, 214, 144, .18);
+  color: #ffe7b2;
+  background: rgba(211, 173, 103, .11);
+  font-size: 17px;
+}
+
+.quick-contact strong {
+  color: #fff;
+  font-size: 13px;
+}
+
+.quick-contact small {
+  color: rgba(221, 229, 241, .67);
+  font-size: 11px;
+}
+
+.stats {
+  z-index: 5;
+  margin-top: -50px;
+}
+
+.stats-grid {
+  overflow: visible;
+  border: 1px solid rgba(255, 255, 255, .4);
+  border-radius: 24px;
+  background: rgba(247, 245, 239, .91);
+  box-shadow: 0 23px 70px rgba(7, 9, 17, .13), inset 0 1px 0 #fff;
+  backdrop-filter: blur(16px);
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.stat {
+  position: relative;
+  min-height: 124px;
+  padding: 24px 24px 22px;
+  border-right-color: rgba(20, 23, 32, .1);
+  transition: background .4s ease, transform .4s var(--atelier-ease);
+}
+
+.stat::after {
+  position: absolute;
+  right: 20px;
+  bottom: 18px;
+  left: 20px;
+  height: 1px;
+  content: "";
+  opacity: 0;
+  background: linear-gradient(90deg, var(--atelier-champagne), transparent);
+  transform: scaleX(.2);
+  transform-origin: left;
+  transition: opacity .35s ease, transform .45s var(--atelier-ease);
+}
+
+.stat:hover {
+  z-index: 1;
+  background: rgba(255, 255, 255, .94);
+  box-shadow: 0 13px 30px rgba(7, 9, 17, .08);
+  transform: translateY(-5px);
+}
+
+.stat:hover::after {
+  opacity: 1;
+  transform: scaleX(1);
+}
+
+.stat strong {
+  color: #11141e;
+  font-size: clamp(20px, 2vw, 26px);
+  font-weight: 800;
+  letter-spacing: -.065em;
+}
+
+.stat span {
+  margin-top: 6px;
+  color: #656d7b;
+  font-size: 11px;
+  font-weight: 650;
+  line-height: 1.42;
+}
+
+main {
+  padding-top: 100px;
+}
+
+section {
+  scroll-margin-top: 110px;
+}
+
+.section-heading {
+  align-items: flex-end;
+  margin-bottom: 31px;
+}
+
+.section-kicker {
+  color: #9a6a20;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: .16em;
+}
+
+.section-heading h2 {
+  max-width: 730px;
+  margin-top: 10px;
+  color: #11141e;
+  font-size: clamp(31px, 4vw, 46px);
+  font-weight: 800;
+  letter-spacing: -.065em;
+  text-wrap: balance;
+}
+
+.section-description {
+  max-width: 410px;
+  color: #667080;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.benefits-grid {
+  gap: 14px;
+}
+
+.benefit-card {
+  position: relative;
+  padding: 25px;
+  overflow: hidden;
+  border-color: rgba(19, 22, 30, .1);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, .68);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, .85), 0 7px 20px rgba(10, 13, 21, .035);
+  backdrop-filter: blur(8px);
+  transition: transform .55s var(--atelier-ease), box-shadow .55s var(--atelier-ease), border-color .4s ease;
+}
+
+.benefit-card::before {
+  position: absolute;
+  top: -55px;
+  right: -55px;
+  width: 130px;
+  height: 130px;
+  border: 1px solid rgba(211, 173, 103, .2);
+  border-radius: 50%;
+  content: "";
+  opacity: 0;
+  transform: scale(.5);
+  transition: transform .55s var(--atelier-ease), opacity .4s ease;
+}
+
+.benefit-card:hover {
+  z-index: 1;
+  border-color: rgba(211, 173, 103, .48);
+  box-shadow: var(--atelier-shadow-2), 0 0 0 5px rgba(211, 173, 103, .06);
+  transform: translateY(-7px);
+}
+
+.benefit-card:hover::before {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.benefit-icon {
+  width: 48px;
+  height: 48px;
+  border: 1px solid rgba(211, 173, 103, .23);
+  color: #9b6e28;
+  background: linear-gradient(135deg, #fffaf0, #f0dfbb);
+  box-shadow: inset 0 1px 0 #fff, 0 7px 15px rgba(157, 109, 32, .09);
+  font-size: 21px;
+  transition: transform .45s var(--atelier-ease), box-shadow .45s var(--atelier-ease);
+}
+
+.benefit-card:hover .benefit-icon {
+  box-shadow: inset 0 1px 0 #fff, 0 12px 20px rgba(157, 109, 32, .15);
+  transform: rotate(-6deg) scale(1.06);
+}
+
+.benefit-card h3 {
+  position: relative;
+  margin-top: 18px;
+  color: #171a24;
+  font-size: 17px;
+  letter-spacing: -.035em;
+}
+
+.benefit-card p {
+  position: relative;
+  color: #677080;
+  font-size: 13px;
+}
+
+.catalog-section {
+  padding: 115px 0;
+}
+
+.catalog-panel {
+  position: relative;
+  padding: 26px;
+  overflow: hidden;
+  border-color: rgba(18, 21, 30, .11);
+  border-radius: 30px;
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, .96), rgba(246, 244, 239, .94)),
+    #fff;
+  box-shadow: var(--atelier-shadow-2), inset 0 1px 0 #fff;
+}
+
+.catalog-panel::before {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 38%;
+  height: 2px;
+  content: "";
+  background: linear-gradient(90deg, transparent, var(--atelier-champagne), var(--atelier-champagne-bright));
+}
+
+.catalog-top {
+  position: relative;
+  gap: 18px;
+  margin-bottom: 21px;
+}
+
+.search-wrap span {
+  z-index: 1;
+  color: #8f98a6;
+  font-size: 14px;
+}
+
+#search {
+  height: 57px;
+  border-color: rgba(18, 21, 30, .12);
+  border-radius: 16px;
+  color: #19202d;
+  background: #f5f4f1;
+  font-size: 13px;
+  box-shadow: inset 0 1px 2px rgba(20, 22, 30, .025);
+}
+
+#search::placeholder {
+  color: #969eaa;
+}
+
+#search:focus {
+  border-color: rgba(181, 125, 39, .72);
+  background: #fff;
+  box-shadow: 0 0 0 5px rgba(211, 173, 103, .14), inset 0 1px 2px rgba(20, 22, 30, .02);
+}
+
+.result-count {
+  min-width: 153px;
+  color: #657080;
+  font-size: 11px;
+  font-weight: 750;
+}
+
+.filters {
+  position: relative;
+  gap: 7px;
+  padding-bottom: 2px;
+}
+
+.filter {
+  padding: 9px 13px;
+  border-color: rgba(18, 21, 30, .12);
+  color: #657080;
+  background: rgba(255, 255, 255, .75);
+  font-size: 11px;
+  font-weight: 750;
+  transition: transform .35s var(--atelier-ease), color .3s ease, background .3s ease, border-color .3s ease, box-shadow .3s ease;
+}
+
+.filter:hover {
+  border-color: rgba(211, 173, 103, .64);
+  color: #6f4a14;
+  background: #fff9eb;
+  box-shadow: 0 6px 14px rgba(132, 92, 26, .08);
+  transform: translateY(-2px);
+}
+
+.filter[aria-pressed="true"] {
+  border-color: #171a25;
+  color: #fff;
+  background: #171a25;
+  box-shadow: 0 8px 18px rgba(23, 26, 37, .19);
+}
+
+.catalog-category {
+  gap: 10px;
+  margin: 35px 0 15px;
+  color: #171a25;
+  font-size: 18px;
+  letter-spacing: -.045em;
+}
+
+.catalog-category::after {
+  display: block;
+  height: 1px;
+  flex: 1;
+  content: "";
+  background: linear-gradient(90deg, rgba(211, 173, 103, .36), transparent);
+}
+
+.product-grid {
+  gap: 13px;
+}
+
+.product-card {
+  position: relative;
+  min-height: 222px;
+  padding: 20px;
+  overflow: hidden;
+  border-color: rgba(18, 21, 30, .1);
+  border-radius: 18px;
+  background: linear-gradient(145deg, #fff, #f9f9f7);
+  box-shadow: 0 2px 4px rgba(12, 15, 23, .015);
+  transform: translateY(0);
+  transition: transform .5s var(--atelier-ease), border-color .4s ease, box-shadow .5s var(--atelier-ease), background .4s ease;
+}
+
+.product-card::before {
+  position: absolute;
+  top: -40%;
+  right: -45%;
+  width: 180px;
+  height: 180px;
+  border: 1px solid rgba(211, 173, 103, .22);
+  border-radius: 50%;
+  content: "";
+  opacity: 0;
+  transform: scale(.75);
+  transition: opacity .45s ease, transform .65s var(--atelier-ease);
+}
+
+.product-card:hover {
+  z-index: 2;
+  border-color: rgba(195, 147, 67, .56);
+  background: #fff;
+  box-shadow: 0 22px 44px rgba(16, 18, 27, .12), 0 0 0 5px rgba(211, 173, 103, .055);
+  transform: translateY(-6px);
+}
+
+.product-card:hover::before {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.product-topline,
+.product-card h3,
+.product-detail,
+.product-bottom {
+  position: relative;
+  z-index: 1;
+}
+
+.product-category {
+  color: #9b6a1e;
+  font-size: 9px;
+  letter-spacing: .11em;
+}
+
+.stock-badge {
+  padding: 5px 8px;
+  border: 1px solid rgba(11, 156, 115, .16);
+  color: #087456;
+  background: #e9f7f2;
+  font-size: 9px;
+  letter-spacing: .01em;
+}
+
+.stock-badge.out-of-stock {
+  border-color: rgba(190, 62, 62, .14);
+  color: #a03030;
+  background: #fff0ef;
+}
+
+.stock-badge.service {
+  border-color: rgba(49, 95, 219, .14);
+  color: #2c58c6;
+  background: #eaf0ff;
+}
+
+.product-card h3 {
+  margin-top: 13px;
+  color: #1c202c;
+  font-size: 16px;
+  letter-spacing: -.035em;
+}
+
+.product-detail {
+  color: #758090;
+  font-size: 12px;
+}
+
+.product-bottom {
+  padding-top: 16px;
+  border-top-color: rgba(19, 22, 30, .08);
+}
+
+.price-note {
+  color: #858f9d;
+  font-size: 10px;
+  font-weight: 650;
+}
+
+.price {
+  padding: 5px 8px;
+  border: 1px solid rgba(211, 173, 103, .17);
+  border-radius: 8px;
+  color: #704711;
+  background: linear-gradient(135deg, #fff8e9, #f6e3ba);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .8);
+  font-size: 17px;
+  letter-spacing: -.045em;
+}
+
+.add-to-cart {
+  min-width: 46px;
+  height: 40px;
+  padding: 0 10px;
+  border: 1px solid rgba(38, 29, 11, .15);
+  border-radius: 11px;
+  color: #261b0a;
+  background: linear-gradient(135deg, #f8dfad, #d7a64e);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .65), 0 6px 13px rgba(157, 106, 25, .12);
+  font-size: 11px;
+  transition: transform .35s var(--atelier-ease), box-shadow .35s ease, background .3s ease;
+}
+
+.add-to-cart:hover {
+  color: #171008;
+  background: linear-gradient(135deg, #fff0c8, #e6bb68);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .8), 0 10px 18px rgba(157, 106, 25, .2);
+  transform: translateY(-3px) scale(1.025);
+}
+
+.add-to-cart[disabled] {
+  border-color: transparent;
+  color: #9aa2ad;
+  background: #eceeef;
+  box-shadow: none;
+}
+
+.empty-results {
+  margin-top: 16px;
+  border: 1px dashed rgba(18, 21, 30, .18);
+  border-radius: 17px;
+  color: #717b88;
+  background: rgba(255, 255, 255, .5);
+}
+
+.service-band {
+  position: relative;
+  overflow: hidden;
+  padding: 105px 0;
+  background:
+    radial-gradient(circle at 8% 12%, rgba(211, 173, 103, .19), transparent 24rem),
+    radial-gradient(circle at 95% 94%, rgba(49, 95, 219, .24), transparent 32rem),
+    linear-gradient(135deg, #0a0c13, #161a29 55%, #101e3e);
+}
+
+.service-band::before {
+  position: absolute;
+  inset: 0;
+  content: "";
+  opacity: .23;
+  background-image: linear-gradient(rgba(255, 255, 255, .1) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, .1) 1px, transparent 1px);
+  background-size: 74px 74px;
+  mask-image: linear-gradient(90deg, #000, transparent 75%);
+}
+
+.service-band .wrap {
+  position: relative;
+}
+
+.service-band .section-kicker {
+  color: var(--atelier-champagne-bright);
+}
+
+.service-band .section-heading h2 {
+  color: #fff;
+}
+
+.service-band .section-description {
+  color: rgba(221, 229, 245, .65);
+}
+
+.service-list {
+  gap: 13px;
+}
+
+.service-item {
+  min-height: 102px;
+  padding: 20px;
+  overflow: hidden;
+  border-color: rgba(255, 255, 255, .12);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, .055);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .065);
+  backdrop-filter: blur(10px);
+  transition: border-color .4s ease, background .4s ease, transform .5s var(--atelier-ease), box-shadow .5s ease;
+}
+
+.service-item:hover {
+  border-color: rgba(248, 214, 144, .38);
+  background: rgba(255, 255, 255, .085);
+  box-shadow: 0 17px 34px rgba(0, 0, 0, .16), inset 0 1px 0 rgba(255, 255, 255, .09);
+  transform: translateY(-5px);
+}
+
+.service-item-icon {
+  width: 46px;
+  height: 46px;
+  border: 1px solid rgba(248, 214, 144, .18);
+  color: #ffe5ab;
+  background: rgba(211, 173, 103, .13);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .08);
+  font-size: 20px;
+}
+
+.service-item h3 {
+  color: #fff;
+  font-size: 15px;
+  letter-spacing: -.025em;
+}
+
+.service-item p {
+  color: rgba(218, 227, 243, .67);
+  font-size: 12px;
+}
+
+.quote-section {
+  padding: 110px 0;
+}
+
+.quote-layout {
+  border: 1px solid rgba(18, 21, 30, .1);
+  border-radius: 29px;
+  box-shadow: var(--atelier-shadow-2), inset 0 1px 0 #fff;
+}
+
+.quote-copy {
+  position: relative;
+  padding: 45px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 14% 13%, rgba(211, 173, 103, .26), transparent 27%),
+    linear-gradient(145deg, #10131d, #1e2639);
+}
+
+.quote-copy::after {
+  position: absolute;
+  right: -60px;
+  bottom: -50px;
+  width: 230px;
+  height: 230px;
+  border: 1px solid rgba(248, 214, 144, .25);
+  border-radius: 50%;
+  content: "";
+  box-shadow: 0 0 0 28px rgba(248, 214, 144, .04), 0 0 0 56px rgba(248, 214, 144, .025);
+}
+
+.quote-copy .section-kicker {
+  color: var(--atelier-champagne-bright);
+}
+
+.quote-copy h2 {
+  position: relative;
+  margin-top: 9px;
+  font-size: clamp(31px, 3.2vw, 40px);
+  font-weight: 800;
+  letter-spacing: -.065em;
+}
+
+.quote-copy p {
+  position: relative;
+  color: rgba(220, 229, 244, .72);
+  font-size: 14px;
+}
+
+.quote-contacts {
+  position: relative;
+}
+
+.quote-contacts a {
+  color: #fff;
+  font-size: 13px;
+  transition: color .25s ease, padding-left .35s var(--atelier-ease);
+}
+
+.quote-contacts a:hover {
+  padding-left: 6px;
+  color: var(--atelier-champagne-bright);
+}
+
+.quote-form {
+  padding: 40px;
+  background: #fdfcf9;
+}
+
+.field {
+  gap: 8px;
+}
+
+.field label {
+  color: #394252;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.field input,
+.field select,
+.field textarea {
+  padding: 13px 14px;
+  border-color: rgba(18, 21, 30, .12);
+  border-radius: 12px;
+  color: #1c222f;
+  background: #f5f4f1;
+  font-size: 13px;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: rgba(181, 125, 39, .72);
+  background: #fff;
+  box-shadow: 0 0 0 5px rgba(211, 173, 103, .14);
+}
+
+.reviews-section {
+  padding-bottom: 107px;
+}
+
+.review {
+  position: relative;
+  padding: 25px;
+  overflow: hidden;
+  border-color: rgba(18, 21, 30, .1);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, .77);
+  box-shadow: 0 6px 19px rgba(10, 13, 21, .035);
+  transition: transform .5s var(--atelier-ease), box-shadow .5s var(--atelier-ease);
+}
+
+.review:hover {
+  box-shadow: var(--atelier-shadow-1);
+  transform: translateY(-5px);
+}
+
+.stars {
+  color: #c99948;
+}
+
+.review p {
+  color: #626d7d;
+  font-size: 13px;
+}
+
+.avatar {
+  color: #fff;
+  background: linear-gradient(135deg, #1c202c, #3d465b);
+  box-shadow: 0 6px 13px rgba(15, 18, 27, .13);
+}
+
+.faq-section {
+  padding-bottom: 108px;
+}
+
+.faq-list {
+  gap: 10px;
+}
+
+.faq {
+  border-color: rgba(18, 21, 30, .11);
+  border-radius: 15px;
+  background: rgba(255, 255, 255, .74);
+  box-shadow: 0 4px 14px rgba(10, 13, 21, .025);
+  transition: border-color .35s ease, box-shadow .35s ease, background .35s ease;
+}
+
+.faq[open] {
+  border-color: rgba(211, 173, 103, .5);
+  background: #fff;
+  box-shadow: 0 12px 26px rgba(10, 13, 21, .07);
+}
+
+.faq summary {
+  color: #1e2330;
+  font-size: 14px;
+  font-weight: 750;
+}
+
+.faq p {
+  color: #687281;
+  font-size: 13px;
+}
+
+.manager-section {
+  padding-bottom: 110px;
+}
+
+.manager-card {
+  position: relative;
+  gap: 25px;
+  padding: 31px;
+  overflow: hidden;
+  border-color: rgba(18, 21, 30, .1);
+  border-radius: 25px;
+  background: linear-gradient(135deg, #fff, #f0ede5);
+  box-shadow: var(--atelier-shadow-1), inset 0 1px 0 #fff;
+}
+
+.manager-card::before {
+  position: absolute;
+  top: -150px;
+  right: -95px;
+  width: 300px;
+  height: 300px;
+  border: 1px solid rgba(211, 173, 103, .2);
+  border-radius: 50%;
+  content: "";
+  box-shadow: 0 0 0 38px rgba(211, 173, 103, .04), 0 0 0 76px rgba(211, 173, 103, .025);
+}
+
+.manager-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.manager-monogram {
+  border: 1px solid rgba(255, 255, 255, .55);
+  background: linear-gradient(135deg, #282d3c, #11131a);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .12), 0 12px 22px rgba(18, 21, 30, .18);
+}
+
+.manager-label {
+  color: #9a6a20;
+  font-size: 10px;
+  letter-spacing: .14em;
+}
+
+.manager-card h2 {
+  color: #181c27;
+  font-size: clamp(24px, 3vw, 34px);
+  letter-spacing: -.055em;
+}
+
+.manager-card p {
+  color: #6a7483;
+}
+
+footer {
+  position: relative;
+  overflow: hidden;
+  border-top: 1px solid rgba(255, 255, 255, .08);
+  color: #f1f3f7;
+  background: #0c0e15;
+}
+
+footer::before {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 2px;
+  content: "";
+  background: linear-gradient(90deg, transparent 8%, rgba(211, 173, 103, .9), rgba(49, 95, 219, .8), transparent 92%);
+}
+
+.footer-main {
+  position: relative;
+  padding-top: 70px;
+}
+
+.footer-description,
+.footer-list a {
+  color: rgba(225, 231, 242, .6);
+}
+
+.footer-list a:hover {
+  color: var(--atelier-champagne-bright);
+}
+
+.footer-title {
+  color: #fff;
+  font-size: 13px;
+}
+
+.back-top,
+.cart-fab {
+  z-index: 50;
+  border-color: rgba(255, 255, 255, .24);
+  box-shadow: 0 14px 28px rgba(10, 12, 19, .22), inset 0 1px 0 rgba(255, 255, 255, .2);
+  backdrop-filter: blur(13px);
+}
+
+.back-top {
+  color: #19130a;
+  background: linear-gradient(135deg, #fff0c8, #d8a84f);
+}
+
+.back-top:hover {
+  color: #19130a;
+  background: linear-gradient(135deg, #fff6da, #e7bf70);
+  transform: translateY(-4px);
+}
+
+.cart-fab {
+  padding: 12px 16px;
+  border-color: rgba(255, 255, 255, .24);
+  color: #fff;
+  background: rgba(14, 17, 27, .9);
+  font-size: 12px;
+}
+
+.cart-fab:hover {
+  background: #1e2331;
+  box-shadow: 0 19px 34px rgba(10, 12, 19, .28), inset 0 1px 0 rgba(255, 255, 255, .2);
+  transform: translateY(-4px);
+}
+
+.cart-count {
+  border: 1px solid rgba(255, 255, 255, .45);
+  color: #1d1609;
+  background: var(--atelier-champagne-bright);
+}
+
+.overlay {
+  background: rgba(6, 8, 13, .56);
+  backdrop-filter: blur(5px);
+}
+
+.cart-panel {
+  border-left: 1px solid rgba(255, 255, 255, .58);
+  background: linear-gradient(145deg, #fff, #f3f1eb);
+  box-shadow: -25px 0 70px rgba(0, 0, 0, .2);
+}
+
+.cart-header {
+  border-bottom-color: rgba(18, 21, 30, .1);
+}
+
+.cart-header h2 {
+  color: #171a25;
+  letter-spacing: -.045em;
+}
+
+.close-button {
+  border-color: rgba(18, 21, 30, .12);
+  color: #303746;
+  background: rgba(255, 255, 255, .7);
+}
+
+.close-button:hover {
+  border-color: rgba(211, 173, 103, .5);
+  color: #171a25;
+  background: #fff8e9;
+}
+
+.cart-item {
+  border-bottom-color: rgba(18, 21, 30, .09);
+}
+
+.cart-item strong {
+  color: #222733;
+}
+
+.cart-item small,
+.cart-subtotal {
+  color: #6f7987;
+}
+
+.quantity {
+  border-color: rgba(18, 21, 30, .12);
+  background: #fff;
+}
+
+.quantity button:hover {
+  color: #61410f;
+  background: #fff5df;
+}
+
+.remove {
+  color: #a03939;
+}
+
+.cart-footer {
+  border-top-color: rgba(18, 21, 30, .1);
+  background: rgba(255, 255, 255, .6);
+}
+
+.cart-total {
+  color: #1a1e29;
+}
+
+.toast {
+  z-index: 120;
+  border: 1px solid rgba(255, 255, 255, .18);
+  color: #fff;
+  background: rgba(14, 17, 27, .94);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, .26);
+  backdrop-filter: blur(16px);
+}
+
+.atelier-reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity .8s var(--atelier-ease), transform .8s var(--atelier-ease);
+}
+
+.atelier-reveal.atelier-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.atelier-reveal:nth-child(2) { transition-delay: .06s; }
+.atelier-reveal:nth-child(3) { transition-delay: .12s; }
+.atelier-reveal:nth-child(4) { transition-delay: .18s; }
+.atelier-reveal:nth-child(5) { transition-delay: .24s; }
+.atelier-reveal:nth-child(6) { transition-delay: .30s; }
+
+.atelier-ripple {
+  position: absolute;
+  z-index: 4;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  pointer-events: none;
+  opacity: .45;
+  background: rgba(255, 255, 255, .88);
+  transform: translate(-50%, -50%) scale(0);
+  animation: atelierRipple .75s ease-out forwards;
+}
+
+@keyframes atelierShine {
+  0%, 66% { left: -70%; }
+  82%, 100% { left: 135%; }
+}
+
+@keyframes atelierBolt {
+  0% { opacity: .65; transform: rotate(8deg) scale(1); }
+  100% { opacity: 1; transform: rotate(2deg) scale(1.1); }
+}
+
+@keyframes atelierOrbitOne {
+  0% { transform: translate3d(0, 0, 0) scale(.9); }
+  100% { transform: translate3d(14rem, 13rem, 0) scale(1.25); }
+}
+
+@keyframes atelierOrbitTwo {
+  0% { transform: translate3d(0, 0, 0) scale(.85); }
+  100% { transform: translate3d(-18rem, 11rem, 0) scale(1.2); }
+}
+
+@keyframes atelierRipple {
+  0% { opacity: .48; transform: translate(-50%, -50%) scale(0); }
+  100% { opacity: 0; transform: translate(-50%, -50%) scale(28); }
+}
+
+@media (max-width: 1040px) {
+  .hero-grid {
+    gap: 38px;
+  }
+
+  .contact-card {
+    padding: 26px;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stat:nth-child(2n) {
+    border-right: 0;
+  }
+}
+
+@media (max-width: 760px) {
+  .announcement {
+    padding-right: 15px;
+    padding-left: 15px;
+    font-size: 9px;
+    letter-spacing: .04em;
+  }
+
+  .site-header {
+    top: 36px;
+    padding-top: 12px;
+  }
+
+  .site-header.atelier-header-scrolled {
+    padding: 7px 0;
+  }
+
+  .navbar {
+    min-height: 56px;
+    padding: 7px 9px 7px 11px;
+    border-radius: 16px;
+  }
+
+  .brand {
+    font-size: 16px;
+  }
+
+  .brand-mark {
+    width: 37px;
+    height: 37px;
+    border-radius: 12px;
+    font-size: 18px;
+  }
+
+  .nav-call {
+    display: none;
+  }
+
+  .menu-button {
+    border-color: rgba(255, 255, 255, .2);
+    color: #fff;
+    background: rgba(255, 255, 255, .06);
+  }
+
+  .mobile-menu {
+    margin-top: 8px;
+    padding: 7px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, .13);
+    border-radius: 15px;
+    background: rgba(14, 16, 24, .92);
+    box-shadow: 0 15px 34px rgba(0, 0, 0, .18);
+    backdrop-filter: blur(16px);
+  }
+
+  .mobile-menu a {
+    padding: 12px;
+    border-radius: 10px;
+    color: rgba(255, 255, 255, .76);
+    font-size: 13px;
+  }
+
+  .mobile-menu a:hover {
+    color: #fff;
+    background: rgba(255, 255, 255, .06);
+  }
+
+  .hero {
+    min-height: 0;
+  }
+
+  .hero-grid {
+    min-height: 0;
+    padding: 140px 0 86px;
+  }
+
+  .hero-grid::before {
+    right: -65vw;
+    width: 130vw;
+  }
+
+  h1 {
+    font-size: clamp(40px, 12vw, 58px);
+  }
+
+  .hero-copy {
+    font-size: 14px;
+  }
+
+  .contact-card {
+    margin-top: 6px;
+    padding: 23px;
+  }
+
+  .contact-card > p {
+    max-height: 230px;
+  }
+
+  .stats {
+    margin-top: -30px;
+  }
+
+  .stats-grid {
+    border-radius: 17px;
+  }
+
+  .stat {
+    min-height: 105px;
+    padding: 19px 16px;
+  }
+
+  .stat strong {
+    font-size: 18px;
+  }
+
+  main {
+    padding-top: 74px;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+  }
+
+  .section-description {
+    text-align: left;
+  }
+
+  .catalog-section,
+  .quote-section {
+    padding: 75px 0;
+  }
+
+  .catalog-panel {
+    padding: 15px;
+    border-radius: 20px;
+  }
+
+  .catalog-top {
+    align-items: stretch;
+    gap: 10px;
+    flex-direction: column;
+  }
+
+  .result-count {
+    min-width: 0;
+    text-align: left;
+  }
+
+  .product-card {
+    min-height: 208px;
+    padding: 17px;
+  }
+
+  .product-grid {
+    gap: 10px;
+  }
+
+  .service-band {
+    padding: 75px 0;
+  }
+
+  .quote-copy,
+  .quote-form {
+    padding: 27px 21px;
+  }
+
+  .manager-card {
+    padding: 23px;
+  }
+
+  .manager-card .button {
+    width: 100%;
+  }
+
+  .cart-fab {
+    right: 15px;
+    bottom: 17px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .001ms !important;
+  }
+
+  .atelier-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+</style>
+
+<style id="efe-final-fixes">
+/* EFE ELEKTRİK — final cleanup and compatibility fixes */
+.menu-button {
+  position: relative;
+  z-index: 2;
+  border-color: rgba(255,255,255,.22);
+  color: #fff;
+  background: rgba(255,255,255,.08);
+}
+@media (max-width: 900px) {
+  .navbar { position: relative; }
+  .mobile-menu.open {
+    top: calc(100% + 9px);
+    z-index: 35;
+    width: auto;
+    right: 0;
+    left: auto;
+    min-width: min(290px, calc(100vw - 28px));
+  }
+}
+.product-card {
+  position: relative;
+}
+.product-card::before {
+  content: "⚡";
+  position: absolute;
+  top: 15px;
+  right: 16px;
+  opacity: .10;
+  font-size: 42px;
+  pointer-events: none;
+}
+.product-card h3 {
+  padding-right: 34px;
+}
+@media (max-width: 650px) {
+  .product-card::before { font-size: 34px; top: 12px; right: 12px; }
+}
+</style>
+
+</head>
+<body>
+  <div class="atelier-ambient" aria-hidden="true">
+    <span class="atelier-ambient__orb atelier-ambient__orb--gold"></span>
+    <span class="atelier-ambient__orb atelier-ambient__orb--blue"></span>
+  </div>
+  <div class="atelier-progress" aria-hidden="true"></div>
+  <div class="atelier-cursor-glow" aria-hidden="true"></div>
+  <div class="announcement">
+    ⚡ Elektrik malzemeleri ve servis için hızlı destek.
+    <a href="https://wa.me/905442542353" target="_blank" rel="noopener">WhatsApp'tan ulaşın →</a>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap navbar">
+      <a class="brand" href="#anasayfa">
+        <span class="brand-mark">⚡</span>
+        <span>Efe Elektrik</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Ana menü">
+        <a href="#urunler">Ürünler</a>
+        <a href="#hizmetler">Hizmetler</a>
+        <a href="#teklif">Teklif Al</a>
+        <a href="#sss">Sık Sorulanlar</a>
+      </nav>
+
+      <button class="menu-button" id="mobileMenuButton" type="button" aria-label="Mobil menüyü aç" aria-expanded="false" aria-controls="mobileMenu">☰</button>
+
+    <nav class="wrap mobile-menu" id="mobileMenu" aria-label="Mobil menü">
+      <a href="#urunler">Ürünler</a>
+      <a href="#hizmetler">Hizmetler</a>
+      <a href="#teklif">Teklif Al</a>
+      <a href="#sss">Sık Sorulanlar</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="anasayfa">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">✦ İstanbul / Gaziosmanpaşa · Hızlı destek</span>
+        <h1>Elektrikte doğru ürün, <em>güvenilir hizmet.</em></h1>
+        <p class="hero-copy">Aydınlatma, kablo, elektrik malzemeleri ve profesyonel servis desteği için güvenilir çözüm ortağınız. İhtiyacınızı seçin, sepetinizi oluşturun ve WhatsApp üzerinden anında bilgi alın.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#urunler">📋 Ürünleri ve fiyatları İncele</a>
+          <a class="button button-glass" href="https://wa.me/905442542353" target="_blank" rel="noopener">💬 WhatsApp Hattı</a>
+        </div>
+        <div class="hero-points">
+          <span>✓ Güncel fiyat listesi</span>
+          <span>✓ Hızlı ve doğru iletişim</span>
+          <span>✓ Hemen Gaziosmanpaşa çevresinde 15 dakika içinde destek</span>
+        </div>
+      </div>
+
+      <aside class="contact-card">
+        <div class="contact-card-kicker">Hakkımızda:</div>
+        <h2>BİZ KİMİZ?</h2>
+        <p>Biz 2019 senesinden beridir EFE ELEKTRİK şirketiyle hizmetinizde, Ustamız Ekrem Bey 2004'ten beridir sizinledir ve kısacası
+
+Gaziosmanpaşa ve çevresinde güvenilir elektrik hizmeti sunan deneyimli bir ekibiz. Ev, iş yeri ve ticari alanlarda elektrik arızaları, yeni tesisat kurulumu, priz ve anahtar montajı, sigorta değişimi, aydınlatma sistemleri, avize montajı ve birçok elektrik işinde titizlikle hizmet veriyoruz.
+
+Her işe güvenlik ve kalite anlayışıyla yaklaşarak, müşterilerimize kalıcı ve güvenilir çözümler sunmayı hedefliyoruz. Kullandığımız malzemelerde kaliteye önem veriyor, yapılan işlemleri özenle tamamlıyoruz.
+
+Müşteri memnuniyeti bizim için her zaman ön plandadır. İhtiyacınız olan elektrik hizmetini zamanında, düzenli ve profesyonel şekilde sunmak için çalışıyoruz.
+
+Gaziosmanpaşa başta olmak üzere çevre bölgelerde elektrik çözümleri için bize güvenebilirsiniz.
+.</p>
+        <a class="quick-contact" href="tel:+905442542353">
+          <span class="quick-icon">📞</span>
+          <span><strong>Hemen arayın</strong><small>0544 254 23 53</small></span>
+        </a>
+        <a class="quick-contact" href="https://wa.me/905442542353" target="_blank" rel="noopener">
+          <span class="quick-icon">💬</span>
+          <span><strong>WhatsApp'tan yazın</strong><small>Hızlı ürün ve servis desteği</small></span>
+        </a>
+        <a class="quick-contact" href="https://maps.app.goo.gl/cQiMALjQvNXrV2D19" target="_blank" rel="noopener">
+          <span class="quick-icon">📍</span>
+          <span><strong>Mağaza konumu</strong><small>İstanbul / Gaziosmanpaşa</small></span>
+        </a>
+      </aside>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="wrap stats-grid">
+      <div class="stat"><strong>2026</strong><span>Güncel fiyat listesi</span></div>
+      <div class="stat"><strong>7/24</strong><span>WhatsApp iletişimi</span></div>
+      <div class="stat"><strong>47</strong><span>Ürün ve hizmet kategorisi </span></div>
+      <div class="stat"><strong>Hızlı</strong><span>Teklif ve sipariş desteği</span></div>
+      <div class="stat"><strong>5 Yıldızlı İşletme</strong><span>Gaziosmanpaşa'nın Elektrikçisi</span></div>
+     <div class="stat"><strong>22 Senelik Ustamız</strong><span>2004'ten beridir ustamız Ekrem Bey</span></div>
+     <div class="stat"><strong>6 senelik işletme</strong><span>2019'dan beridir işletmemiz EFE ELEKTRİK</span></div>
+     <div class="stat"><strong>Elemanlarımız ve Ustalarımız</strong><span>Mahmut Ekrem MÜLAYİM (Usta), Ramazan KATILMIŞ (Usta), Bünyamin AYYILDIZ (Çırak), Muhammed Emre MÜLAYİM (Web sitesi tasarımsısı)</span></div>
+
+
+
+
+    </div>
+  </div>
+
+  <main>
+    <section class="wrap" id="neden-biz">
+      <div class="section-heading">        <div>
+          <div class="section-kicker">Efe Elektrik farkı ile...</div>
+          <h2>İhtiyacınıza uygun, net çözümler</h2>
+        </div>
+        <p class="section-description">Ürün seçiminden servis talebine kadar süreci kolay, anlaşılır ve hızlı tutuyoruz.</p>
+      </div>
+      <div class="benefits-grid">
+        <article class="benefit-card"><div class="benefit-icon">⚡</div><h3>Doğru ürün seçimi</h3><p>Ev, ofis ve iş yeri ihtiyaçlarına uygun malzemeleri kolayca inceleyin.</p></article>
+        <article class="benefit-card"><div class="benefit-icon">🛠️</div><h3>Profesyonel servis</h3><p>Arıza, montaj ve uygulama talepleriniz için hızlı destek alın.</p></article>
+        <article class="benefit-card"><div class="benefit-icon">💬</div><h3>Kolay sipariş</h3><p>Sepetinizi oluşturun, sipariş özetini WhatsApp üzerinden tek dokunuşla gönderin.</p></article>
+        <article class="benefit-card"><div class="benefit-icon">💵</div><h3>Bütçe Dostu</h3><p>Tamamen uygun fiyatlar ile beraber.</p></article>
+        <article class="benefit-card"><div class="benefit-icon">🔎</div><h3>Ücretsiz keşif</h3><p> bina, ofis, şantiye ve villa gibi tüm yapılarda ücretsiz keşif .</p></article>
+        <article class="benefit-card"><div class="benefit-icon">🤝</div><h3>Yüz yüze görüşme</h3><p>Dilediğiniz zaman iletişime geçip yüz yüze görüşme imkanı.</p></article>
+
+
+
+      </div>
+    </section>
+
+    <section class="catalog-section wrap" id="urunler">
+      <div class="section-heading">
+        <div>
+          <div class="section-kicker">2026 Güncel Liste</div>
+          <h2>Ürünler ve hizmetler</h2>
+        </div>
+        <p class="section-description">Arama ve kategori filtresiyle ihtiyacınızı bulun. Stokta olmayan ürünler sepete eklenemez.</p>
+      </div>
+      <div class="catalog-panel">
+        <div class="catalog-top">
+          <label class="search-wrap">
+            <span aria-hidden="true">🔎</span>
+            <input id="search" type="search" placeholder="Ürün veya hizmet aramak için boşluk bırakın..." aria-label="Ürün veya hizmet ara">
+          </label>
+          <div class="result-count" id="resultCount" aria-live="polite"></div>
+        </div>
+        <div class="filters" id="filters" aria-label="Kategori filtreleri"></div>
+        
+<!-- Ürün kataloğu: 47 ürün/hizmet JavaScript veri listesinden otomatik oluşturulur. -->
+      <div id="products"></div>
+      </div>
+    </section>
+
+    <section class="service-band" id="hizmetler">
+      <div class="wrap">
+        <div class="section-heading">
+          <div><div class="section-kicker">Sahada destek</div><h2>Profesyonel elektrik hizmetleri</h2></div>
+          <p class="section-description">Servisleri sepete ekleyebilir veya teklif formu üzerinden doğrudan iletebilirsiniz.</p>
+        </div>
+        <div class="service-list">
+          <article class="service-item"><div class="service-item-icon">🔧</div><div><h3>Arıza tespit ve çözüm</h3><p>Elektrik arızaları için hızlı inceleme ve çözüm desteği.</p></div></article>
+          <article class="service-item"><div class="service-item-icon">💡</div><div><h3>Aydınlatma montajı</h3><p>Avize, LED panel, şerit LED ve armatür uygulamaları.</p></div></article>
+          <article class="service-item"><div class="service-item-icon">📺</div><div><h3>TV ve haberleşme</h3><p>Televizyon kanal ayarı, Cat6 uçlama ve bağlantı işleri.</p></div></article>
+          <article class="service-item"><div class="service-item-icon">⚙️</div><div><h3>Pano düzenleme</h3><p>Sigorta kutusu düzenleme ve elektrik güvenliği desteği.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-section wrap" id="teklif">
+      <div class="quote-layout">
+        <div class="quote-copy">
+          <div class="section-kicker">Hızlı teklif</div>
+          <h2>Talebinizi birkaç adımda iletin</h2>
+          <p>Formu doldurduğunuzda bilgileriniz WhatsApp mesajına dönüştürülür; dilediğiniz zaman düzenleyip gönderebilirsiniz.</p>
+          <div class="quote-contacts"><a href="tel:+905442542353">☎ 0544 254 23 53</a><a href="https://wa.me/905442542353" target="_blank" rel="noopener">💬 WhatsApp destek hattı</a></div>
+        </div>
+        <form class="quote-form" id="quoteForm">
+          <div class="form-grid">
+            <div class="field"><label for="customerName">Ad Soyad</label><input id="customerName" name="name" autocomplete="name" required></div>
+            <div class="field"><label for="customerPhone">Telefon</label><input id="customerPhone" name="phone" type="tel" autocomplete="tel" required></div>
+            <div class="field full"><label for="requestType">Talep türü</label><select id="requestType" name="type"><option>Ürün fiyat ve stok bilgisi</option><option>Toplu alım teklifi</option><option>Elektrik servis talebi</option><option>Montaj ve uygulama</option></select></div>
+            <div class="field full"><label for="customerNote">Notunuz</label><textarea id="customerNote" name="note" placeholder="İhtiyacınızı, ürün kodunu veya adres bilginizi yazabilirsiniz."></textarea></div>
+          </div>
+          <button class="button button-green form-button" type="submit">WhatsApp ile teklif iste</button>
+        </form>
+      </div>
+    </section>
+
+    
+    <section class="faq-section wrap" id="sss">
+      <div class="section-heading"><div><div class="section-kicker">Yardım</div><h2>Sık sorulanlar</h2></div></div>
+      <div class="faq-list">
+        <details class="faq"><summary>Sipariş nasıl verilir?</summary><p>Ürünleri sepete ekleyin, adetlerini düzenleyin ve “WhatsApp ile sipariş ver” düğmesini kullanın. Mesajda sipariş özetiniz otomatik olarak yer alır.</p></details>
+        <details class="faq"><summary>Stokta olmayan ürünleri neden sepete ekleyemiyorum?</summary><p>Stokta o ürünler ve hizmetleriç<input type="button" value=""> için yanlış sipariş oluşmasını engelliyoruz. Alternatif ürün veya güncel tedarik bilgisi için WhatsApp üzerinden yazabilirsiniz.</p></details>
+        <details class="faq"><summary>Hizmetler de sepete eklenebilir mi?</summary><p>Evet. Servisler de ürünler gibi sepete ekleyebilir, fiyat ve uygunluk için WhatsApp üzerinden teklif isteyebilirsiniz.</p></details>
+        <details class="faq"><summary>Sepetim sayfayı kapatınca silinir mi?</summary><p>Tarayıcınız izin verdiği sürece sepetiniz cihazınızda saklanır ve sayfayı tekrar açtığınızda korunur.</p></details>
+      </div>
+    </section>
+
+    <section class="manager-section wrap">
+      <div class="manager-card"><div class="manager-monogram">EFE</div><div><div class="manager-label">EFE ELEKTRİK</div><h2>Ürün ve servis ihtiyacınız için hızlı destek</h2><p>Sepetinizi paylaşın veya doğrudan Ekrem Bey'e yazın; stok, teslimat ve hizmet detaylarını birlikte netleştirelim.</p></div><a class="button button-primary" href="https://wa.me/905442542353" target="_blank" rel="noopener">WhatsApp'a yaz</a></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-main">
+      <div><a class="brand" href="#anasayfa"><span class="brand-mark">⚡</span><span>Efe Elektrik</span></a><p class="footer-description">Elektrik malzemeleri, aydınlatma ürünleri ve profesyonel servis ihtiyaçları için pratik çözüm noktası.</p></div>
+      <div><h3 class="footer-title">Hızlı bağlantılar</h3><div class="footer-list"><a href="#urunler">Ürünler</a><a href="#hizmetler">Hizmetler</a><a href="#teklif">Teklif al</a></div></div>
+      <div><h3 class="footer-title">İletişim</h3><div class="footer-list"><a href="tel:+905442542353">0544 254 23 53</a><a href="https://wa.me/905442542353" target="_blank" rel="noopener">WhatsApp</a><a href="https://maps.app.goo.gl/cQiMALjQvNXrV2D19" target="_blank" rel="noopener">Gaziosmanpaşa / İstanbul</a></div></div>
+    </div>
+   <footer>
+  <center><p>© 2026 Tüm Hakları Saklıdır.</p></center>
+  <center><p>Bu web sitesi <strong>Muhammed Emre MÜLAYİM</strong> tarafından tasarlanmış ve geliştirilmiştir.</p></center>
+</footer>
+
+  <button class="back-top" id="backTop" type="button" aria-label="Sayfanın başına dön">↑</button>
+  <button class="cart-fab" id="cartButton" type="button" aria-haspopup="dialog" aria-controls="cartPanel">🛒 Sepet <span class="cart-count" id="cartCount" aria-label="Sepette 0 ürün">0</span></button>
+  <div class="overlay" id="overlay" aria-hidden="true"></div>
+  <aside class="cart-panel" id="cartPanel" role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true">
+    <div class="cart-header"><h2 id="cartTitle">Sipariş sepeti</h2><button class="close-button" id="closeCart" type="button" aria-label="Sepeti kapat">×</button></div>
+    <div class="cart-items" id="cartItems" aria-live="polite"></div>
+    <div class="cart-footer"><div class="cart-total"><span>Toplam</span><span id="cartTotal">0,00 TL</span></div><button class="button button-green checkout" id="checkout" type="button">WhatsApp ile sipariş ver</button></div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (() => {
+      'use strict';
+
+      const WHATSAPP_NUMBER = '905442542353';
+      const STORAGE_KEY = 'efe-elektrik-premium-cart-v1';
+      const currency = new Intl.NumberFormat('tr-TR', { style: 'currency', currency: 'TRY', minimumFractionDigits: 2 });
+
+      const products = [
+        {
+          id: 1,
+          category: 'Aydınlatma',
+          name: 'Cata 65W Beyaz LED Ampul',
+          unit: 'adet',
+          price: 129,
+          available: true
+        },
+        {
+          id: 2,
+          category: 'Aydınlatma',
+          name: 'ACK 9W LED Ampul',
+          unit: 'adet',
+          price: 59,
+          available: true
+        },
+        {
+          id: 3,
+          category: 'Aydınlatma',
+          name: 'Cata 6W Sıva Altı LED Panel',
+          unit: 'adet',
+          price: 99,
+          available: true
+        },
+        {
+          id: 4,
+          category: 'Aydınlatma',
+          name: 'Cata 9W Sıva Altı LED Panel',
+          unit: 'adet',
+          price: 119,
+          available: true
+        },
+        {
+          id: 5,
+          category: 'Aydınlatma',
+          name: 'Cata 18W Sıva Altı LED Panel',
+          unit: 'adet',
+          price: 169,
+          available: true
+        },
+        {
+          id: 6,
+          category: 'Aydınlatma',
+          name: 'Cata 252W Şerit LED Trafosu',
+          unit: 'adet',
+          price: 449,
+          available: true
+        },
+        {
+          id: 7,
+          category: 'Aydınlatma',
+          name: 'Sensörlü Tavan Armatürü',
+          unit: 'adet',
+          price: 339,
+          available: true
+        },
+        {
+          id: 8,
+          category: 'Aydınlatma',
+          name: 'LED Şerit Gün Işığı',
+          unit: 'metre',
+          price: 89,
+          available: true
+        },
+        {
+          id: 9,
+          category: 'Kablo',
+          name: 'Öznur NVV Antigron 5x2,5 NYM Kablo',
+          unit: '10 metre',
+          price: 999,
+          available: true
+        },
+        {
+          id: 10,
+          category: 'Kablo',
+          name: 'Reçber Anten Kablosu',
+          unit: '10 metre',
+          price: 299,
+          available: true
+        },
+        {
+          id: 11,
+          category: 'Kablo',
+          name: 'Fiber Optik Kablo',
+          unit: '10 metre',
+          price: 349,
+          available: true
+        },
+        {
+          id: 12,
+          category: 'Kablo',
+          name: 'TTR Siyah 3x0,75 Kablo',
+          unit: '10 metre',
+          price: 349,
+          available: true
+        },
+        {
+          id: 13,
+          category: 'Kablo',
+          name: '3x1,5 NYM Kablo',
+          unit: '10 metre',
+          price: 699,
+          available: true
+        },
+        {
+          id: 14,
+          category: 'Kablo',
+          name: '3x2,5 NYM Kablo',
+          unit: '10 metre',
+          price: 949,
+          available: true
+        },
+        {
+          id: 15,
+          category: 'Anahtar & Priz',
+          name: 'Viko Karre Tekli Anahtar',
+          unit: 'adet',
+          price: 119,
+          available: true
+        },
+        {
+          id: 16,
+          category: 'Anahtar & Priz',
+          name: 'Viko Karre Topraklı Priz',
+          unit: 'adet',
+          price: 119,
+          available: true
+        },
+        {
+          id: 17,
+          category: 'Anahtar & Priz',
+          name: "Viko Çoklu Priz 3'lü",
+          unit: 'adet',
+          price: 399,
+          available: true
+        },
+        {
+          id: 18,
+          category: 'Anahtar & Priz',
+          name: 'Sıva Üstü Buat',
+          unit: 'adet',
+          price: 149,
+          available: true
+        },
+        {
+          id: 19,
+          category: 'Güvenlik',
+          name: 'Yangın Alarm Butonu',
+          unit: 'adet',
+          price: 599,
+          available: true
+        },
+        {
+          id: 20,
+          category: 'Güvenlik',
+          name: 'Duman Dedektörü',
+          unit: 'adet',
+          price: 599,
+          available: true
+        },
+        {
+          id: 21,
+          category: 'Güvenlik',
+          name: 'LED Acil Çıkış Armatürü',
+          unit: 'adet',
+          price: 499,
+          available: true
+        },
+        {
+          id: 22,
+          category: 'Servis',
+          name: 'Arıza Çözüm ve Servis',
+          unit: 'başlangıç',
+          price: 799,
+          available: true,
+          service: true
+        },
+        {
+          id: 23,
+          category: 'Servis',
+          name: 'Viko Anahtar Değişimi',
+          unit: 'hizmet',
+          price: 799,
+          available: true,
+          service: true
+        },
+        {
+          id: 24,
+          category: 'Servis',
+          name: 'LED Şerit Döşeme',
+          unit: 'metre',
+          price: 149,
+          available: true,
+          service: true
+        },
+        {
+          id: 25,
+          category: 'Servis',
+          name: 'Televizyon Kanal Montajı',
+          unit: 'hizmet',
+          price: 799,
+          available: true,
+          service: true
+        },
+        {
+          id: 26,
+          category: 'Servis',
+          name: 'Avize Montajı',
+          unit: 'hizmet',
+          price: 499,
+          available: true,
+          service: true
+        },
+        {
+          id: 27,
+          category: 'Servis',
+          name: 'Sigorta Kutusu Düzenleme',
+          unit: 'başlangıç',
+          price: 999,
+          available: true,
+          service: true
+        },
+        {
+          id: 28,
+          category: 'Pano Sistemleri',
+          name: "8'li Sıva Üstü Sigorta Kutusu",
+          unit: 'adet',
+          price: 249,
+          available: true
+        },
+        {
+          id: 29,
+          category: 'Pano Sistemleri',
+          name: 'C Tipi 16A Otomatik Sigorta',
+          unit: 'adet',
+          price: 149,
+          available: true
+        },
+        {
+          id: 30,
+          category: 'Otomasyon',
+          name: 'Zaman Ayarlı Dijital Priz',
+          unit: 'adet',
+          price: 349,
+          available: false
+        },
+        {
+          id: 31,
+          category: 'Otomasyon',
+          name: 'Fotoselli Sensör',
+          unit: 'adet',
+          price: 269,
+          available: false
+        },
+        {
+          id: 32,
+          category: 'Enerji Çözümleri',
+          name: "Akım Korumalı 6'lı Priz",
+          unit: 'adet',
+          price: 749,
+          available: true
+        },
+        {
+          id: 33,
+          category: 'Enerji Çözümleri',
+          name: '12V 7Ah Kuru Akü',
+          unit: 'adet',
+          price: 729,
+          available: false
+        },
+        {
+          id: 34,
+          category: 'Haberleşme',
+          name: 'Cat6 İnternet Kablosu',
+          unit: 'metre',
+          price: 29,
+          available: true
+          
+        },
+        {
+ id: 35,
+         category: 'Haberleşme',
+         name: 'RJ45 Cat6 Konnektör',
+         unit: 'adet',
+         price: 19,
+         available: true,
+},
+        {
+          id: 36,
+          category: 'Akıllı Ev',
+          name: 'Wi-Fi Akıllı Priz',
+          unit: 'adet',
+          price: 599,
+          available: false
+        },
+        {
+          id: 37,
+          category: 'Akıllı Ev',
+          name: 'Akıllı Wi-Fi Ampul',
+          unit: 'adet',
+          price: 389,
+          available: false
+        },
+        {
+          id: 38,
+          category: 'Havalandırma',
+          name: '100 mm Banyo Aspiratörü',
+          unit: 'adet',
+          price: 499,
+          available: true
+        },
+        {
+          id: 39,
+          category: 'Havalandırma',
+          name: 'Aspiratör Borusu 100 mm',
+          unit: 'metre',
+          price: 365,
+          available: false
+        },
+        {
+          id: 40,
+          category: 'Isıtma',
+          name: 'Termostatlı Isıtıcı Priz',
+          unit: 'adet',
+          price: 749,
+          available: false
+        },
+        {
+          id: 41,
+          category: 'Isıtma',
+          name: 'Elektrikli Havlu Isıtıcı Bağlantısı',
+          unit: 'adet',
+          price: 399,
+          available: false
+        },
+        {
+          id: 42,
+          category: 'Bahçe Aydınlatma',
+          name: '20W IP65 LED Projektör',
+          unit: 'adet',
+          price: 399,
+          available: true
+        },
+        {
+          id: 43,
+          category: 'Bahçe Aydınlatma',
+          name: 'Bahçe Kazıklı Solar Armatür',
+          unit: 'adet',
+          price: 499,
+          available: true
+        },
+        {
+          id: 44,
+          category: 'El Aletleri',
+          name: 'İzoleli Tornavida Seti',
+          unit: 'set',
+          price: 629,
+          available: false
+        },
+        {
+          id: 45,
+          category: 'El Aletleri',
+          name: 'Kablo Soyma Pensesi',
+          unit: 'adet',
+          price: 319,
+          available: false
+        },
+        {
+          id: 46,
+          category: 'Ölçüm Cihazları',
+          name: 'Dijital Multimetre',
+          unit: 'adet',
+          price: 899,
+          available: false
+        },
+        {
+          id: 47,
+          category: 'Ölçüm Cihazları',
+          name: 'Faz Kontrol Kalemi',
+          unit: 'adet',
+          price: 79,
+          available: false
+        }
+      ];
+
+      const productById = new Map(products.map((product) => [product.id, product]));
+      const elements = {
+        search: document.querySelector('#search'),
+        filters: document.querySelector('#filters'),
+        products: document.querySelector('#products'),
+        resultCount: document.querySelector('#resultCount'),
+        cartButton: document.querySelector('#cartButton'),
+        cartCount: document.querySelector('#cartCount'),
+        cartPanel: document.querySelector('#cartPanel'),
+        overlay: document.querySelector('#overlay'),
+        closeCart: document.querySelector('#closeCart'),
+        cartItems: document.querySelector('#cartItems'),
+        cartTotal: document.querySelector('#cartTotal'),
+        checkout: document.querySelector('#checkout'),
+        toast: document.querySelector('#toast'),
+        backTop: document.querySelector('#backTop'),
+        mobileMenuButton: document.querySelector('#mobileMenuButton'),
+        mobileMenu: document.querySelector('#mobileMenu'),
+        quoteForm: document.querySelector('#quoteForm')
+      };
+
+      let activeCategory = 'Tümü';
+      let lastFocusedElement = null;
+      let toastTimer = null;
+
+      function escapeHtml(value) {
+        return String(value).replace(/[&<>'"]/g, (character) => ({
+          '&': '&amp;',
+          '<': '&lt;',
+          '>': '&gt;',
+          "'": '&#39;',
+          '"': '&quot;'
+        }[character]));
+      }
+
+      function loadCart() {
+        try {
+          const savedCart = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+          return Object.fromEntries(Object.entries(savedCart).filter(([id, quantity]) => productById.has(Number(id)) && Number.isInteger(quantity) && quantity > 0 && quantity <= 99));
+        } catch {
+          return {};
+        }
+      }
+
+      let cart = loadCart();
+
+      function saveCart() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(cart));
+        } catch {
+          // Tarayıcı depolaması engellense bile mevcut oturumdaki sepet çalışmaya devam eder.
+        }
+      }
+
+      function showToast(message) {
+        elements.toast.textContent = message;
+        elements.toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => elements.toast.classList.remove('show'), 2800);
+      }
+
+      function getVisibleProducts() {
+        const searchText = elements.search.value.trim().toLocaleLowerCase('tr-TR');
+        return products.filter((product) => {
+          const categoryMatches = activeCategory === 'Tümü' || product.category === activeCategory;
+          const searchMatches = !searchText || `${product.name} ${product.category} ${product.unit}`.toLocaleLowerCase('tr-TR').includes(searchText);
+          return categoryMatches && searchMatches;
+        });
+      }
+
+      function renderFilters() {
+        const categories = ['Tümü', ...new Set(products.map((product) => product.category))];
+        elements.filters.innerHTML = categories.map((category) => `<button class="filter" type="button" data-filter="${escapeHtml(category)}" aria-pressed="${category === activeCategory}">${escapeHtml(category)}</button>`).join('');
+      }
+
+      function productCard(product) {
+        const stockClass = product.available ? (product.service ? 'service' : '') : 'out-of-stock';
+        const stockText = product.service ? 'Hizmet' : (product.available ? 'Stokta' : 'Stokta değil');
+        const action = product.available
+          ? `<button class="add-to-cart" type="button" data-add-product="${product.id}" aria-label="${escapeHtml(product.name)} sepete ekle">Sepete ekle</button>`
+          : '<button class="add-to-cart" type="button" disabled>Stokta değil</button>';
+        return `<article class="product-card"><div class="product-topline"><span class="product-category">${escapeHtml(product.category)}</span><span class="stock-badge ${stockClass}">${stockText}</span></div><h3>${escapeHtml(product.name)}</h3><p class="product-detail">Ürün, stok ve servis bilgisini hemen alın.</p><div class="product-bottom"><div><span class="price-note">Birim: ${escapeHtml(product.unit)}</span><span class="price">${currency.format(product.price)}</span></div>${action}</div></article>`;
+      }
+
+      function renderProducts() {
+        const visibleProducts = getVisibleProducts();
+        elements.resultCount.textContent = `${visibleProducts.length} ürün/hizmet bulundu`;
+
+        if (!visibleProducts.length) {
+          elements.products.innerHTML = '<div class="empty-results">Aramanızla eşleşen ürün veya hizmet bulunamadı.</div>';
+          return;
+        }
+
+        const groups = new Map();
+        visibleProducts.forEach((product) => {
+          if (!groups.has(product.category)) {
+            groups.set(product.category, []);
+          }
+          groups.get(product.category).push(product);
+        });
+
+        elements.products.innerHTML = [...groups].map(([category, items]) => `<section aria-label="${escapeHtml(category)}"><h3 class="catalog-category">⚡ ${escapeHtml(category)}</h3><div class="product-grid">${items.map(productCard).join('')}</div></section>`).join('');
+      }
+
+      function getCartEntries() {
+        return Object.entries(cart).map(([id, quantity]) => ({ product: productById.get(Number(id)), quantity })).filter((entry) => entry.product);
+      }
+
+      function renderCart() {
+        const entries = getCartEntries();
+        const count = entries.reduce((total, entry) => total + entry.quantity, 0);
+        const total = entries.reduce((sum, entry) => sum + entry.product.price * entry.quantity, 0);
+
+        elements.cartCount.textContent = count;
+        elements.cartCount.setAttribute('aria-label', `Sepette ${count} ürün`);
+        elements.cartTotal.textContent = currency.format(total);
+        elements.checkout.disabled = entries.length === 0;
+
+        if (!entries.length) {
+          elements.cartItems.innerHTML = '<div class="cart-empty">Sepetiniz henüz boş.<br>Ürün kartlarındaki “Sepete ekle” düğmesini kullanın.</div>';
+          return;
+        }
+
+        elements.cartItems.innerHTML = entries.map(({ product, quantity }) => `<article class="cart-item"><div class="cart-item-top"><div><strong>${escapeHtml(product.name)}</strong><small>${escapeHtml(product.unit)} · ${currency.format(product.price)}</small></div><span class="cart-subtotal">${currency.format(product.price * quantity)}</span></div><div class="cart-item-controls"><div class="quantity" aria-label="${escapeHtml(product.name)} adedi"><button type="button" data-cart-action="decrease" data-product-id="${product.id}" aria-label="Adedi azalt">−</button><strong aria-live="polite">${quantity}</strong><button type="button" data-cart-action="increase" data-product-id="${product.id}" aria-label="Adedi artır">+</button></div><button class="remove" type="button" data-cart-action="remove" data-product-id="${product.id}">Kaldır</button></div></article>`).join('');
+      }
+
+      function updateCart() {
+        saveCart();
+        renderCart();
+      }
+
+      function addToCart(id) {
+        const product = productById.get(id);
+        if (!product || !product.available) {
+          showToast('Bu ürün şu anda stokta değil.');
+          return;
+        }
+        cart[id] = Math.min(99, (cart[id] || 0) + 1);
+        updateCart();
+        showToast(`${product.name} sepete eklendi.`);
+      }
+
+      function changeQuantity(id, action) {
+        if (!cart[id]) {
+          return;
+        }
+        if (action === 'increase') {
+          cart[id] = Math.min(99, cart[id] + 1);
+        }
+        if (action === 'decrease') {
+          cart[id] -= 1;
+        }
+        if (action === 'remove' || cart[id] <= 0) {
+          delete cart[id];
+        }
+        updateCart();
+      }
+
+      function openCart() {
+        lastFocusedElement = document.activeElement;
+        elements.cartPanel.classList.add('show');
+        elements.overlay.classList.add('show');
+        elements.cartPanel.setAttribute('aria-hidden', 'false');
+        document.body.classList.add('no-scroll');
+        elements.closeCart.focus();
+      }
+
+      function closeCart() {
+        elements.cartPanel.classList.remove('show');
+        elements.overlay.classList.remove('show');
+        elements.cartPanel.setAttribute('aria-hidden', 'true');
+        document.body.classList.remove('no-scroll');
+        if (lastFocusedElement && document.contains(lastFocusedElement)) {
+          lastFocusedElement.focus();
+        }
+      }
+
+      function sendCartToWhatsApp() {
+        const entries = getCartEntries();
+        if (!entries.length) {
+          return;
+        }
+        const total = entries.reduce((sum, entry) => sum + entry.product.price * entry.quantity, 0);
+        const lines = entries.map(({ product, quantity }) => `• ${product.name} — ${quantity} ${product.unit} × ${currency.format(product.price)} = ${currency.format(product.price * quantity)}`);
+        const message = ['Merhaba, aşağıdaki ürünler için sipariş/teklif talebi oluşturmak istiyorum:', '', ...lines, '', `Toplam: ${currency.format(total)}`, '', 'Ad Soyad:', 'Teslimat / adres bilgisi:'].join('\n');
+        window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`, '_blank', 'noopener');
+      }
+
+      function sendQuoteToWhatsApp(event) {
+        event.preventDefault();
+        const data = new FormData(elements.quoteForm);
+        const message = ['Merhaba, teklif talep etmek istiyorum:', '', `Ad Soyad: ${data.get('name')}`, `Telefon: ${data.get('phone')}`, `Talep türü: ${data.get('type')}`, `Not: ${data.get('note') || '-'}`].join('\n');
+        window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`, '_blank', 'noopener');
+      }
+
+      function updateBackToTopButton() {
+        elements.backTop.classList.toggle('show', window.scrollY > 500);
+      }
+
+      elements.search.addEventListener('input', renderProducts);
+
+      elements.filters.addEventListener('click', (event) => {
+        const button = event.target.closest('[data-filter]');
+        if (!button) {
+          return;
+        }
+        activeCategory = button.dataset.filter;
+        renderFilters();
+        renderProducts();
+      });
+
+      elements.products.addEventListener('click', (event) => {
+        const button = event.target.closest('[data-add-product]');
+        if (button) {
+          addToCart(Number(button.dataset.addProduct));
+        }
+      });
+
+      elements.cartItems.addEventListener('click', (event) => {
+        const button = event.target.closest('[data-cart-action]');
+        if (button) {
+          changeQuantity(Number(button.dataset.productId), button.dataset.cartAction);
+        }
+      });
+
+      elements.cartButton.addEventListener('click', openCart);
+      elements.closeCart.addEventListener('click', closeCart);
+      elements.overlay.addEventListener('click', closeCart);
+      elements.checkout.addEventListener('click', sendCartToWhatsApp);
+      elements.quoteForm.addEventListener('submit', sendQuoteToWhatsApp);
+      elements.backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+      window.addEventListener('scroll', updateBackToTopButton, { passive: true });
+
+      if (elements.mobileMenuButton && elements.mobileMenu) {
+        elements.mobileMenuButton.addEventListener('click', () => {
+          const isOpen = elements.mobileMenu.classList.toggle('open');
+          elements.mobileMenuButton.setAttribute('aria-expanded', String(isOpen));
+          elements.mobileMenuButton.setAttribute('aria-label', isOpen ? 'Mobil menüyü kapat' : 'Mobil menüyü aç');
+        });
+
+        elements.mobileMenu.addEventListener('click', () => {
+          elements.mobileMenu.classList.remove('open');
+          elements.mobileMenuButton.setAttribute('aria-expanded', 'false');
+          elements.mobileMenuButton.setAttribute('aria-label', 'Mobil menüyü aç');
+        });
+      }
+
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && elements.cartPanel.classList.contains('show')) {
+          closeCart();
+        }
+      });
+
+      renderFilters();
+      renderProducts();
+      renderCart();
+      updateBackToTopButton();
+    })();
+  </script>
+
+  <script id="atelier-premium-interactions">
+    (() => {
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const header = document.querySelector('.site-header');
+      const progress = document.querySelector('.atelier-progress');
+      const cursor = document.querySelector('.atelier-cursor-glow');
+      const hero = document.querySelector('.hero');
+      const heroGrid = document.querySelector('.hero-grid');
+      const contactCard = document.querySelector('.contact-card');
+
+      const setProgress = () => {
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        const ratio = max > 0 ? (window.scrollY / max) * 100 : 0;
+        if (progress) {
+          progress.style.setProperty('--atelier-progress', `${Math.min(100, Math.max(0, ratio))}%`);
+        }
+        if (header) {
+          header.classList.toggle('atelier-header-scrolled', window.scrollY > 48);
+        }
+      };
+
+      const revealTargets = () => {
+        const selectors = [
+          '.section-heading',
+          '.benefit-card',
+          '.catalog-panel',
+          '.service-item',
+          '.quote-layout',
+          '.review',
+          '.faq',
+          '.manager-card',
+          '.stat'
+        ];
+        document.querySelectorAll(selectors.join(',')).forEach((element) => {
+          if (!element.classList.contains('atelier-reveal')) {
+            element.classList.add('atelier-reveal');
+            observer.observe(element);
+          }
+        });
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('atelier-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: .12, rootMargin: '0px 0px -28px' });
+
+      const addRipple = (event) => {
+        const button = event.target.closest('.button, .add-to-cart, .filter, .nav-call, .cart-fab, .back-top');
+        if (!button || button.disabled || reduceMotion) return;
+        const rect = button.getBoundingClientRect();
+        const ripple = document.createElement('span');
+        ripple.className = 'atelier-ripple';
+        ripple.style.left = `${event.clientX - rect.left}px`;
+        ripple.style.top = `${event.clientY - rect.top}px`;
+        button.append(ripple);
+        ripple.addEventListener('animationend', () => ripple.remove(), { once: true });
+      };
+
+      const tiltCard = (card, event) => {
+        if (reduceMotion || !window.matchMedia('(hover: hover)').matches) return;
+        const rect = card.getBoundingClientRect();
+        const x = (event.clientX - rect.left) / rect.width - .5;
+        const y = (event.clientY - rect.top) / rect.height - .5;
+        card.style.setProperty('--contact-rotate-x', `${-y * 3.5}deg`);
+        card.style.setProperty('--contact-rotate-y', `${x * 4.5}deg`);
+      };
+
+      if (contactCard) {
+        contactCard.addEventListener('pointermove', (event) => tiltCard(contactCard, event));
+        contactCard.addEventListener('pointerleave', () => {
+          contactCard.style.setProperty('--contact-rotate-x', '0deg');
+          contactCard.style.setProperty('--contact-rotate-y', '0deg');
+        });
+      }
+
+      if (!reduceMotion && window.matchMedia('(pointer: fine)').matches) {
+        document.body.classList.add('atelier-pointer');
+        window.addEventListener('pointermove', (event) => {
+          cursor.style.transform = `translate3d(calc(${event.clientX}px - 50%), calc(${event.clientY}px - 50%), 0)`;
+          if (hero && heroGrid && event.clientY < hero.offsetHeight) {
+            const x = (event.clientX / window.innerWidth - .5) * 18;
+            const y = (event.clientY / hero.offsetHeight - .5) * 14;
+            heroGrid.style.setProperty('--hero-grid-x', `${x}px`);
+            heroGrid.style.setProperty('--hero-grid-y', `${y}px`);
+          }
+        }, { passive: true });
+      }
+
+      document.addEventListener('click', addRipple);
+      window.addEventListener('scroll', setProgress, { passive: true });
+      window.addEventListener('resize', setProgress, { passive: true });
+
+      const catalog = document.querySelector('#products');
+      if (catalog) {
+        new MutationObserver(() => revealTargets()).observe(catalog, { childList: true, subtree: true });
+      }
+
+      document.querySelectorAll('.faq').forEach((detail) => {
+        detail.addEventListener('toggle', () => {
+          if (!detail.open) return;
+          document.querySelectorAll('.faq[open]').forEach((openDetail) => {
+            if (openDetail !== detail) openDetail.removeAttribute('open');
+          });
+        });
+      });
+
+      setProgress();
+      revealTargets();
+    })();
+  </script>
+</body>
+</html>
